@@ -199,9 +199,51 @@
     }
   }
 
+  const RATE_LIMIT_KEY = 'djamel_contact_last_sent_at'
+  const ONE_HOUR_MS = 60 * 60 * 1000
+
+  const getRemainingCooldownMinutes = () => {
+    try {
+      const lastSent = Number(window.localStorage.getItem(RATE_LIMIT_KEY) || 0)
+      if (!lastSent) return 0
+      const elapsed = Date.now() - lastSent
+      if (elapsed >= ONE_HOUR_MS) {
+        window.localStorage.removeItem(RATE_LIMIT_KEY)
+        return 0
+      }
+      return Math.max(1, Math.ceil((ONE_HOUR_MS - elapsed) / 60000))
+    } catch {
+      return 0
+    }
+  }
+
+  const syncCooldownState = () => {
+    const remaining = getRemainingCooldownMinutes()
+    if (remaining > 0) {
+      if (submitBtn) submitBtn.disabled = true
+      if (submitLabel) submitLabel.textContent = `Wait ${remaining}m (1 / hour)`
+      setFormStatus(
+        `Limit reached: 1 message per hour. Please wait ${remaining} minute${remaining === 1 ? '' : 's'}.`,
+        'error'
+      )
+      return true
+    }
+    if (submitBtn) submitBtn.disabled = false
+    if (submitLabel) submitLabel.textContent = 'Send Project Inquiry'
+    return false
+  }
+
   if (contactForm) {
+    syncCooldownState()
+    window.setInterval(syncCooldownState, 30000)
+
     contactForm.addEventListener('submit', async (event) => {
       event.preventDefault()
+
+      if (syncCooldownState()) {
+        return
+      }
+
       const formData = new FormData(contactForm)
       const hCaptcha = String(formData.get('h-captcha-response') || '').trim()
 
@@ -214,6 +256,7 @@
       if (submitLabel) submitLabel.textContent = 'Sending...'
       setFormStatus('Sending your message to Djamel...', 'muted')
 
+      let sentSuccessfully = false
       try {
         const payload = Object.fromEntries(formData)
         const res = await fetch('https://api.web3forms.com/submit', {
@@ -227,11 +270,19 @@
         const data = await res.json()
 
         if (res.ok && data.success) {
-          setFormStatus('Message sent! Djamel will reply to your email soon.', 'success')
+          sentSuccessfully = true
+          try {
+            window.localStorage.setItem(RATE_LIMIT_KEY, String(Date.now()))
+          } catch {
+            // Ignore storage errors in restricted browsing modes
+          }
+          setFormStatus('Message sent! Limit: 1 message per hour. Djamel will reply soon.', 'success')
           contactForm.reset()
           if (window.hcaptcha && typeof window.hcaptcha.reset === 'function') {
             window.hcaptcha.reset()
           }
+          if (submitBtn) submitBtn.disabled = true
+          if (submitLabel) submitLabel.textContent = 'Sent (Wait 60m)'
         } else {
           setFormStatus(
             data.message || 'Could not send message. Please try again or email djamel.dev@outlook.com.',
@@ -244,8 +295,10 @@
           'error'
         )
       } finally {
-        if (submitBtn) submitBtn.disabled = false
-        if (submitLabel) submitLabel.textContent = 'Send Project Inquiry'
+        if (!sentSuccessfully) {
+          if (submitBtn) submitBtn.disabled = false
+          if (submitLabel) submitLabel.textContent = 'Send Project Inquiry'
+        }
       }
     })
   }
