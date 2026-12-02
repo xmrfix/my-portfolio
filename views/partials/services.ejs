@@ -1,0 +1,109 @@
+<section id="services" class="py-16 sm:py-24 lg:py-32 bg-[#FAFAFA] border-b border-[#EAEAEA]">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <!-- Section Header -->
+    <div class="max-w-3xl mb-10 sm:mb-14 lg:mb-16" data-anim="services-header">
+      <div class="inline-flex items-center gap-3 mb-3.5 sm:mb-4" data-anim="services-eyebrow-wrap">
+        <span
+          class="block h-[2px] w-8 bg-[#1647FF] origin-left will-change-transform"
+          data-anim="services-rule"
+          aria-hidden="true"
+        ></span>
+        <p
+          class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF]"
+          data-anim="services-eyebrow"
+        >
+          02 — Services
+        </p>
+      </div>
+      <h2
+        class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.12] text-[#101010]"
+        data-anim="services-heading"
+      >
+        Full-stack engineering and sharp interfaces built for real business needs.
+      </h2>
+      <p
+        class="mt-4 sm:mt-5 text-base sm:text-lg text-[#777777] leading-relaxed"
+        data-anim="services-subcopy"
+      >
+        From complete full-stack applications to focused landing pages and portfolios—engineered cleanly from backend to UI.
+      </p>
+    </div>
+
+    <!-- 4 Elegant Service Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8" data-anim="services-grid">
+      <% site.services.forEach((service, idx) => { %>
+        <a
+          href="#contact"
+          data-select-service="<%= service.title %>"
+          data-anim="service-card"
+          data-service-index="<%= idx %>"
+          class="service-card group bg-white border border-[#EAEAEA] hover:border-[#1647FF] rounded-2xl p-5 sm:p-8 lg:p-10 flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-[0_18px_40px_rgba(22,71,255,0.08)] will-change-transform"
+        >
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5 sm:mb-7">
+              <!-- Bespoke 3D PBR Icon (animated independently) -->
+              <div
+                class="icon-3d-stage w-16 h-16 sm:w-20 sm:h-20 will-change-transform"
+                data-anim="service-icon-box"
+              >
+                <img
+                  src="<%= service.icon3d %>"
+                  alt=""
+                  aria-hidden="true"
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img w-full h-full object-contain will-change-transform"
+                  data-anim="service-icon-img"
+                />
+              </div>
+
+              <span
+                class="font-display text-sm font-bold text-[#777777] tracking-wider pt-1"
+                data-anim="service-number"
+              >
+                <%= service.number %>
+              </span>
+            </div>
+
+            <h3
+              class="font-display text-xl sm:text-[1.75rem] font-bold tracking-tight text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+              data-anim="service-title"
+            >
+              <%= service.title %>
+            </h3>
+
+            <p
+              class="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-[#777777]"
+              data-anim="service-desc"
+            >
+              <%= service.description %>
+            </p>
+          </div>
+
+          <!-- Arrow Interaction -->
+          <div
+            class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-[#EAEAEA] flex items-center justify-between text-sm sm:text-base font-semibold text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+            data-anim="service-footer"
+          >
+            <span>Discuss this service</span>
+            <svg
+              class="w-5 h-5 will-change-transform"
+              data-anim="service-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </div>
+        </a>
+      <% }) %>
+    </div>
+  </div>
+</section>

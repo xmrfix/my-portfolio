@@ -1,0 +1,3231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#FFFFFF" />
+<meta name="description" content="Djamel Eddine is an independent full-stack developer building fast, scalable web applications, business websites, redesigns, landing pages, and portfolio sites." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Djamel Eddine — Full-Stack Developer | More Than a Website" />
+<meta property="og:description" content="Djamel Eddine is an independent full-stack developer building fast, scalable web applications, business websites, redesigns, landing pages, and portfolio sites." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Djamel Eddine — Full-Stack Developer | More Than a Website" />
+<meta name="twitter:description" content="Djamel Eddine is an independent full-stack developer building fast, scalable web applications, business websites, redesigns, landing pages, and portfolio sites." />
+<title>Djamel Eddine — Full-Stack Developer | More Than a Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="./vendor/lenis/lenis.css" />
+<link rel="stylesheet" href="./css/styles.css" />
+<link rel="modulepreload" href="./vendor/gsap/index.js" />
+<link rel="modulepreload" href="./vendor/gsap/ScrollTrigger.js" />
+<link rel="modulepreload" href="./vendor/gsap/SplitText.js" />
+<link rel="modulepreload" href="./vendor/lenis/lenis.mjs" />
+<link rel="modulepreload" href="./js/animations/engine.js" />
+<script>document.documentElement.classList.add('js');</script>
+
+  </head>
+  <body class="bg-white text-[#101010] selection:bg-[#EAF1FF] selection:text-[#1647FF]">
+    <div data-scroll-progress class="scroll-progress-bar" aria-hidden="true"></div>
+    <header id="site-header" data-anim="header" class="sticky top-0 z-50 bg-white border-b border-[#EAEAEA] transition-shadow duration-200">
+  <!-- Top Bar: WhatsApp Left | Djamel Centered | Email Right -->
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-12">
+    <div class="h-16 md:h-[72px] grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-4">
+      <!-- Left: WhatsApp (Desktop) / Mobile Menu Button (Mobile) -->
+      <div class="flex items-center justify-start min-w-0" data-anim="header-left">
+        <a
+          href="https://wa.me/213542928482"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group hidden md:inline-flex items-center gap-2 lg:gap-2.5 text-xs lg:text-sm font-medium text-[#101010] hover:text-[#1647FF] transition-colors min-h-[44px]"
+          aria-label="Contact Djamel on WhatsApp"
+        >
+          <span class="icon-3d-stage w-11 h-11 shrink-0">
+            <img
+              src="./assets/icons-3d/contact-whatsapp.png"
+              alt=""
+              aria-hidden="true"
+              width="44"
+              height="44"
+              decoding="async"
+              class="icon-3d-img w-11 h-11 object-contain"
+            />
+          </span>
+          <span class="flex flex-col leading-tight">
+            <span class="text-[10px] lg:text-[11px] font-semibold uppercase tracking-wider text-[#777777]">WhatsApp</span>
+            <span class="font-semibold whitespace-nowrap">+213 542 92 84 82</span>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+          class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-[#EAEAEA] text-[#101010] hover:border-[#1647FF] hover:text-[#1647FF] transition-colors cursor-pointer shrink-0"
+        >
+          <svg id="icon-menu" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Center: Djamel Brand Logo -->
+      <div class="flex items-center justify-center">
+        <a
+          href="#top"
+          data-anim="header-logo"
+          class="font-display text-xl min-[375px]:text-2xl sm:text-[1.7rem] font-extrabold tracking-[-0.04em] text-[#101010] inline-flex items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] px-1 whitespace-nowrap"
+          aria-label="Djamel Eddine Home"
+        >
+          <span>DJAMEL</span>
+          <span data-anim="header-logo-dot" class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#1647FF] ml-0.5 mb-2.5 sm:mb-3"></span>
+        </a>
+      </div>
+
+      <!-- Right: Email Contact (Desktop) / Quick Contact CTA (Mobile) -->
+      <div class="flex items-center justify-end min-w-0" data-anim="header-right">
+        <a
+          href="mailto:djamel.dev@outlook.com"
+          class="group hidden md:inline-flex items-center gap-2 lg:gap-2.5 text-xs lg:text-sm font-medium text-[#101010] hover:text-[#1647FF] transition-colors text-right min-h-[44px]"
+          aria-label="Email Djamel"
+        >
+          <span class="flex flex-col leading-tight">
+            <span class="text-[10px] lg:text-[11px] font-semibold uppercase tracking-wider text-[#777777]">Email</span>
+            <span class="font-semibold whitespace-nowrap">djamel.dev@outlook.com</span>
+          </span>
+          <span class="icon-3d-stage w-11 h-11 shrink-0">
+            <img
+              src="./assets/icons-3d/contact-email.png"
+              alt=""
+              aria-hidden="true"
+              width="44"
+              height="44"
+              decoding="async"
+              class="icon-3d-img w-11 h-11 object-contain"
+            />
+          </span>
+        </a>
+
+        <a
+          href="#contact"
+          class="md:hidden inline-flex items-center justify-center min-h-[44px] px-3.5 sm:px-4 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+        >
+          Contact
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation Sub-bar -->
+    <nav
+      data-anim="header-nav"
+      class="hidden md:flex items-center justify-center gap-1 lg:gap-2 py-2 border-t border-[#EAEAEA]"
+      aria-label="Primary navigation"
+    >
+      
+        <a
+          href="#about"
+          data-anim="header-nav-link"
+          class="nav-link inline-flex items-center min-h-[40px] px-4 lg:px-5 py-2 rounded-lg text-sm font-medium text-[#555555] hover:text-[#1647FF] hover:bg-[#EAF1FF]/70 transition-colors"
+        >
+          About
+        </a>
+      
+        <a
+          href="#services"
+          data-anim="header-nav-link"
+          class="nav-link inline-flex items-center min-h-[40px] px-4 lg:px-5 py-2 rounded-lg text-sm font-medium text-[#555555] hover:text-[#1647FF] hover:bg-[#EAF1FF]/70 transition-colors"
+        >
+          Services
+        </a>
+      
+        <a
+          href="#projects"
+          data-anim="header-nav-link"
+          class="nav-link inline-flex items-center min-h-[40px] px-4 lg:px-5 py-2 rounded-lg text-sm font-medium text-[#555555] hover:text-[#1647FF] hover:bg-[#EAF1FF]/70 transition-colors"
+        >
+          Projects
+        </a>
+      
+        <a
+          href="#process"
+          data-anim="header-nav-link"
+          class="nav-link inline-flex items-center min-h-[40px] px-4 lg:px-5 py-2 rounded-lg text-sm font-medium text-[#555555] hover:text-[#1647FF] hover:bg-[#EAF1FF]/70 transition-colors"
+        >
+          Process
+        </a>
+      
+        <a
+          href="#faq"
+          data-anim="header-nav-link"
+          class="nav-link inline-flex items-center min-h-[40px] px-4 lg:px-5 py-2 rounded-lg text-sm font-medium text-[#555555] hover:text-[#1647FF] hover:bg-[#EAF1FF]/70 transition-colors"
+        >
+          FAQ
+        </a>
+      
+        <a
+          href="#contact"
+          data-anim="header-nav-link"
+          class="nav-link inline-flex items-center min-h-[40px] px-4 lg:px-5 py-2 rounded-lg text-sm font-medium text-[#555555] hover:text-[#1647FF] hover:bg-[#EAF1FF]/70 transition-colors"
+        >
+          Contact
+        </a>
+      
+    </nav>
+  </div>
+
+  <!-- Dedicated Mobile Navigation Drawer -->
+  <div
+    id="mobile-nav"
+    class="md:hidden hidden bg-white border-t border-[#EAEAEA] px-4 sm:px-6 pt-3 pb-6 shadow-xl max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain"
+  >
+    <nav class="flex flex-col gap-1" aria-label="Mobile navigation">
+      
+        <a
+          href="#about"
+          class="mobile-nav-link flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-base sm:text-lg font-semibold text-[#101010] hover:bg-[#EAF1FF] hover:text-[#1647FF] transition-colors"
+        >
+          <span>About</span>
+          <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      
+        <a
+          href="#services"
+          class="mobile-nav-link flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-base sm:text-lg font-semibold text-[#101010] hover:bg-[#EAF1FF] hover:text-[#1647FF] transition-colors"
+        >
+          <span>Services</span>
+          <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      
+        <a
+          href="#projects"
+          class="mobile-nav-link flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-base sm:text-lg font-semibold text-[#101010] hover:bg-[#EAF1FF] hover:text-[#1647FF] transition-colors"
+        >
+          <span>Projects</span>
+          <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      
+        <a
+          href="#process"
+          class="mobile-nav-link flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-base sm:text-lg font-semibold text-[#101010] hover:bg-[#EAF1FF] hover:text-[#1647FF] transition-colors"
+        >
+          <span>Process</span>
+          <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      
+        <a
+          href="#faq"
+          class="mobile-nav-link flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-base sm:text-lg font-semibold text-[#101010] hover:bg-[#EAF1FF] hover:text-[#1647FF] transition-colors"
+        >
+          <span>FAQ</span>
+          <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      
+        <a
+          href="#contact"
+          class="mobile-nav-link flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-base sm:text-lg font-semibold text-[#101010] hover:bg-[#EAF1FF] hover:text-[#1647FF] transition-colors"
+        >
+          <span>Contact</span>
+          <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      
+    </nav>
+
+    <div class="mt-4 pt-4 border-t border-[#EAEAEA] grid grid-cols-1 gap-2.5">
+      <a
+        href="https://wa.me/213542928482"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group flex items-center justify-center gap-2.5 w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-[#EAF1FF] text-[#1647FF] font-semibold text-sm sm:text-base"
+      >
+        <span class="icon-3d-stage w-7 h-7 shrink-0">
+          <img
+            src="./assets/icons-3d/contact-whatsapp.png"
+            alt=""
+            aria-hidden="true"
+            width="28"
+            height="28"
+            decoding="async"
+            class="icon-3d-img w-7 h-7 object-contain"
+          />
+        </span>
+        <span>WhatsApp: +213 542 92 84 82</span>
+      </a>
+      <a
+        href="mailto:djamel.dev@outlook.com"
+        class="group flex items-center justify-center gap-2.5 w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-[#EAEAEA] text-[#101010] font-semibold text-sm sm:text-base break-all"
+      >
+        <span class="icon-3d-stage w-7 h-7 shrink-0">
+          <img
+            src="./assets/icons-3d/contact-email.png"
+            alt=""
+            aria-hidden="true"
+            width="28"
+            height="28"
+            decoding="async"
+            class="icon-3d-img w-7 h-7 object-contain"
+          />
+        </span>
+        <span>djamel.dev@outlook.com</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+    <main>
+      <section id="top" data-anim="hero-section" class="relative bg-white pt-8 sm:pt-12 lg:pt-10 xl:pt-12 2xl:pt-16 pb-0 overflow-hidden">
+  <!-- Subtle architectural background grid layer (GPU parallax only) -->
+  <div
+    data-anim="hero-bg-grid"
+    aria-hidden="true"
+    class="pointer-events-none absolute inset-x-0 top-0 h-[480px] sm:h-[620px] z-0 will-change-transform"
+    style="
+      background-image:
+        linear-gradient(to right, rgba(22, 71, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 71, 255, 0.045) 1px, transparent 1px);
+      background-size: 64px 64px;
+      -webkit-mask-image: radial-gradient(ellipse 78% 72% at 50% 24%, #000 35%, transparent 100%);
+      mask-image: radial-gradient(ellipse 78% 72% at 50% 24%, #000 35%, transparent 100%);
+    "
+  ></div>
+
+  <div class="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 text-center">
+    <!-- Minimal status pill -->
+    <div
+      data-anim="hero-eyebrow"
+      class="inline-flex items-center gap-2 sm:gap-2.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#EAF1FF] text-[#1647FF] text-[11px] min-[375px]:text-xs sm:text-sm font-semibold tracking-wide mb-5 sm:mb-6 lg:mb-5 xl:mb-6 max-w-full will-change-transform"
+    >
+      <span data-anim="hero-eyebrow-dot" class="w-2 h-2 rounded-full bg-[#1647FF] shrink-0"></span>
+      <span>Full-Stack Developer · Available for New Projects</span>
+    </div>
+
+    <!-- Main Bold Blue Headline with "MORE" inside Blue Selection Box -->
+    <h1
+      data-anim="hero-headline"
+      class="font-display font-extrabold tracking-[-0.045em] leading-[1.04] text-[2.25rem] min-[375px]:text-[2.7rem] sm:text-[4rem] md:text-[4.75rem] lg:text-[5rem] xl:text-[5.5rem] 2xl:text-[6.5rem] text-[#1647FF] max-w-5xl mx-auto"
+    >
+      <span
+        class="selection-box selection-box--layered"
+        data-anim="selection-box"
+      >
+        <span
+          data-anim="selection-fill"
+          class="selection-box-fill"
+          aria-hidden="true"
+        ></span>
+        <span
+          data-anim="selection-frame"
+          class="selection-box-border"
+          aria-hidden="true"
+        ></span>
+        <span class="selection-handle selection-handle-tl" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-handle selection-handle-tr" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-handle selection-handle-bl" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-handle selection-handle-br" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-box-text inline-block" data-anim="hero-headline-part">MORE</span>
+      </span>
+      <span class="inline-block" data-anim="hero-headline-part">THAN A WEBSITE</span>
+    </h1>
+
+    <!-- Subtitle -->
+    <p
+      data-anim="hero-subtitle"
+      class="mt-5 sm:mt-6 lg:mt-5 xl:mt-6 text-base sm:text-lg lg:text-xl leading-relaxed text-[#777777] max-w-2xl mx-auto will-change-transform"
+    >
+      End-to-end full-stack engineering combining clean UI architecture, scalable backend logic, and fast production performance for businesses ready to grow with clarity online.
+    </p>
+
+    <!-- Big Crisp CTA Buttons -->
+    <div
+      data-anim="hero-cta-group"
+      class="mt-7 sm:mt-8 lg:mt-7 xl:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4"
+    >
+      <a
+        href="#contact"
+        data-anim="hero-cta"
+        class="inline-flex items-center justify-center gap-3 min-h-[48px] px-7 sm:px-9 py-3.5 sm:py-4 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] hover:shadow-[0_12px_28px_rgba(22,71,255,0.22)] text-white text-base sm:text-lg font-semibold transition-[background-color,color,border-color,box-shadow] duration-200 will-change-transform"
+      >
+        <span>Start a Project</span>
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14m-6-6 6 6-6 6"/>
+        </svg>
+      </a>
+      <a
+        href="#services"
+        data-anim="hero-cta"
+        class="inline-flex items-center justify-center gap-3 min-h-[48px] px-7 sm:px-9 py-3.5 sm:py-4 rounded-xl bg-white hover:bg-[#EAF1FF] text-[#101010] hover:text-[#1647FF] border border-[#EAEAEA] hover:border-[#1647FF]/30 text-base sm:text-lg font-semibold transition-[background-color,color,border-color,box-shadow] duration-200 will-change-transform"
+      >
+        <span>View Services</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Premium MacBook Pro Mockup resting on Subtle Blue Textured Surface -->
+  <div class="hero-surface-stage relative z-10 mt-8 sm:mt-10 lg:mt-8 xl:mt-10 2xl:mt-14" data-anim="hero-stage">
+    <div
+      data-anim="hero-laptop-perspective"
+      class="anim-perspective max-w-[1200px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10 will-change-transform"
+    >
+      <div
+        data-anim="hero-laptop-card"
+        class="rounded-t-2xl sm:rounded-t-3xl overflow-hidden border border-[#EAEAEA] border-b-0 bg-white shadow-[0_28px_70px_rgba(16,16,16,0.12)] origin-bottom will-change-transform"
+      >
+        <img
+          src="./assets/hero-laptop.png"
+          alt="MacBook Pro displaying Djamel Eddine modern blue and white full-stack web interface on a textured royal blue surface"
+          width="1536"
+          height="1024"
+          fetchpriority="high"
+          data-anim="hero-laptop-img"
+          class="w-full h-auto block object-cover will-change-transform"
+        />
+      </div>
+    </div>
+
+    <!-- Subtle blue textured base bar beneath the laptop -->
+    <div
+      data-anim="hero-base-bar"
+      class="hero-blue-texture relative z-20 overflow-hidden border-t border-[#1647FF]/20 py-4 sm:py-5"
+    >
+      <div
+        data-anim="hero-base-texture-drift"
+        aria-hidden="true"
+        class="pointer-events-none absolute -inset-x-12 inset-y-0 opacity-25 will-change-transform"
+        style="
+          background-image:
+            linear-gradient(90deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px),
+            linear-gradient(0deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+          background-size: 48px 48px;
+        "
+      ></div>
+      <div class="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-3 text-[11px] sm:text-xs md:text-sm font-semibold tracking-wider text-white/95 uppercase text-center">
+        <span data-anim="hero-base-item">Full-Stack Architecture</span>
+        <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-white/50" aria-hidden="true"></span>
+        <span data-anim="hero-base-item">Responsive Frontend</span>
+        <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-white/50" aria-hidden="true"></span>
+        <span data-anim="hero-base-item">Scalable Backend Systems</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+      
+<section id="about" data-anim="about-section" class="relative overflow-hidden py-16 sm:py-24 lg:py-32 bg-white border-b border-[#EAEAEA]">
+  <!-- Subtle layered architectural background grid & depth accent (scroll-scrubbed transform only) -->
+  <div
+    data-anim="about-bg-grid"
+    aria-hidden="true"
+    class="pointer-events-none absolute -top-16 -bottom-16 inset-x-0 z-0 will-change-transform"
+    style="
+      background-image:
+        linear-gradient(to right, rgba(16, 16, 16, 0.038) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(16, 16, 16, 0.038) 1px, transparent 1px);
+      background-size: 72px 72px;
+      -webkit-mask-image: linear-gradient(105deg, transparent 8%, rgba(0, 0, 0, 0.75) 55%, transparent 98%);
+      mask-image: linear-gradient(105deg, transparent 8%, rgba(0, 0, 0, 0.75) 55%, transparent 98%);
+    "
+  ></div>
+
+  <div
+    data-anim="about-bg-accent"
+    aria-hidden="true"
+    class="pointer-events-none hidden lg:block absolute top-14 left-[42%] w-[420px] h-[420px] z-0 will-change-transform"
+  >
+    <div class="w-full h-full border border-[#1647FF]/[0.08] rounded-3xl relative">
+      <span class="absolute -top-1.5 -left-1.5 w-3 h-3 border-t-2 border-l-2 border-[#1647FF]/25"></span>
+      <span class="absolute -bottom-1.5 -right-1.5 w-3 h-3 border-b-2 border-r-2 border-[#1647FF]/25"></span>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-start">
+      <!-- Left column -->
+      <div class="lg:col-span-5" data-anim="about-left">
+        <p
+          data-anim="about-eyebrow"
+          class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF] mb-4 sm:mb-5"
+        >
+          01 — Introduction
+        </p>
+        <h2
+          data-anim="about-heading"
+          class="font-display font-extrabold text-[2rem] min-[375px]:text-[2.25rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.1] text-[#101010]"
+        >
+          Built with full-stack discipline and business clarity.
+        </h2>
+        <div
+          data-anim="about-divider"
+          aria-hidden="true"
+          class="mt-6 sm:mt-8 h-[2px] w-16 bg-[#1647FF] origin-left will-change-transform"
+        ></div>
+      </div>
+
+      <!-- Right column -->
+      <div class="lg:col-span-7 space-y-5 sm:space-y-6" data-anim="about-right">
+        <p
+          data-anim="about-lead"
+          data-base-color="#101010"
+          class="font-display text-lg sm:text-2xl lg:text-[1.65rem] font-bold leading-snug text-[#101010]"
+        >
+          Your website or web application is often the first conversation a potential client has with your business. It should feel <span data-anim="about-highlight" class="inline text-[#1647FF] underline decoration-[#1647FF]/35 decoration-2 underline-offset-4 ">clear, structured, fast, and dependable</span>.
+        </p>
+
+        
+          <p
+            data-anim="about-paragraph"
+            data-base-color="#777777"
+            class="text-base sm:text-lg leading-relaxed text-[#777777]"
+          >
+            Djamel Eddine is an independent <span data-anim="about-highlight" class="inline text-[#1647FF] underline decoration-[#1647FF]/35 decoration-2 underline-offset-4 font-semibold">full-stack developer</span> building purposeful web applications, business websites, and storefronts for founders, brands, and professionals. Every project balances <span data-anim="about-highlight" class="inline text-[#1647FF] underline decoration-[#1647FF]/35 decoration-2 underline-offset-4 font-semibold">frontend polish and backend reliability</span>—bridging crisp interfaces with clean APIs, databases, and server-side architecture.
+          </p>
+        
+          <p
+            data-anim="about-paragraph"
+            data-base-color="#777777"
+            class="text-base sm:text-lg leading-relaxed text-[#777777]"
+          >
+            Working directly with a dedicated full-stack engineer means <span data-anim="about-highlight" class="inline text-[#1647FF] underline decoration-[#1647FF]/35 decoration-2 underline-offset-4 font-semibold">clear communication</span>, transparent timelines, <span data-anim="about-highlight" class="inline text-[#1647FF] underline decoration-[#1647FF]/35 decoration-2 underline-offset-4 font-semibold">maintainable code</span>, and zero unnecessary layers between your business goals and production software.
+          </p>
+        
+
+        <div
+          data-anim="about-principles"
+          class="relative pt-6 mt-6 sm:pt-8 sm:mt-8 grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6"
+        >
+          <span
+            data-anim="about-principles-rule"
+            aria-hidden="true"
+            class="pointer-events-none absolute top-0 inset-x-0 h-px bg-[#EAEAEA] origin-left will-change-transform"
+          ></span>
+          
+            <div
+              data-anim="about-principle-wrap"
+              data-depth="0"
+              class="will-change-transform"
+            >
+              <div
+                data-anim="about-principle"
+                class="group relative pl-4 border-l-2 border-[#EAEAEA] will-change-transform"
+              >
+                <span
+                  data-anim="about-principle-accent"
+                  aria-hidden="true"
+                  class="pointer-events-none absolute -left-[2px] top-0 w-[2px] h-full bg-[#1647FF] origin-top will-change-transform"
+                ></span>
+                
+                  <span
+                    data-anim="about-principle-icon"
+                    class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 will-change-transform"
+                  >
+                    <img
+                      src="./assets/icons-3d/why-hierarchy.png"
+                      alt=""
+                      aria-hidden="true"
+                      width="56"
+                      height="56"
+                      loading="lazy"
+                      decoding="async"
+                      class="icon-3d-img w-full h-full object-contain"
+                    />
+                  </span>
+                
+                <span class="block text-xs font-bold uppercase tracking-wider text-[#1647FF]">
+                  Focus
+                </span>
+                <span class="mt-1.5 block text-base font-semibold text-[#101010]">
+                  Full-stack web engineering
+                </span>
+              </div>
+            </div>
+          
+            <div
+              data-anim="about-principle-wrap"
+              data-depth="1"
+              class="will-change-transform"
+            >
+              <div
+                data-anim="about-principle"
+                class="group relative pl-4 border-l-2 border-[#EAEAEA] will-change-transform"
+              >
+                <span
+                  data-anim="about-principle-accent"
+                  aria-hidden="true"
+                  class="pointer-events-none absolute -left-[2px] top-0 w-[2px] h-full bg-[#1647FF] origin-top will-change-transform"
+                ></span>
+                
+                  <span
+                    data-anim="about-principle-icon"
+                    class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 will-change-transform"
+                  >
+                    <img
+                      src="./assets/icons-3d/why-communication.png"
+                      alt=""
+                      aria-hidden="true"
+                      width="56"
+                      height="56"
+                      loading="lazy"
+                      decoding="async"
+                      class="icon-3d-img w-full h-full object-contain"
+                    />
+                  </span>
+                
+                <span class="block text-xs font-bold uppercase tracking-wider text-[#1647FF]">
+                  Collaboration
+                </span>
+                <span class="mt-1.5 block text-base font-semibold text-[#101010]">
+                  Direct, 1-to-1 communication
+                </span>
+              </div>
+            </div>
+          
+            <div
+              data-anim="about-principle-wrap"
+              data-depth="2"
+              class="will-change-transform"
+            >
+              <div
+                data-anim="about-principle"
+                class="group relative pl-4 border-l-2 border-[#EAEAEA] will-change-transform"
+              >
+                <span
+                  data-anim="about-principle-accent"
+                  aria-hidden="true"
+                  class="pointer-events-none absolute -left-[2px] top-0 w-[2px] h-full bg-[#1647FF] origin-top will-change-transform"
+                ></span>
+                
+                  <span
+                    data-anim="about-principle-icon"
+                    class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 will-change-transform"
+                  >
+                    <img
+                      src="./assets/icons-3d/why-code.png"
+                      alt=""
+                      aria-hidden="true"
+                      width="56"
+                      height="56"
+                      loading="lazy"
+                      decoding="async"
+                      class="icon-3d-img w-full h-full object-contain"
+                    />
+                  </span>
+                
+                <span class="block text-xs font-bold uppercase tracking-wider text-[#1647FF]">
+                  Standard
+                </span>
+                <span class="mt-1.5 block text-base font-semibold text-[#101010]">
+                  Fast, scalable, maintainable code
+                </span>
+              </div>
+            </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section id="services" class="py-16 sm:py-24 lg:py-32 bg-[#FAFAFA] border-b border-[#EAEAEA]">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <!-- Section Header -->
+    <div class="max-w-3xl mb-10 sm:mb-14 lg:mb-16" data-anim="services-header">
+      <div class="inline-flex items-center gap-3 mb-3.5 sm:mb-4" data-anim="services-eyebrow-wrap">
+        <span
+          class="block h-[2px] w-8 bg-[#1647FF] origin-left will-change-transform"
+          data-anim="services-rule"
+          aria-hidden="true"
+        ></span>
+        <p
+          class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF]"
+          data-anim="services-eyebrow"
+        >
+          02 — Services
+        </p>
+      </div>
+      <h2
+        class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.12] text-[#101010]"
+        data-anim="services-heading"
+      >
+        Full-stack engineering and sharp interfaces built for real business needs.
+      </h2>
+      <p
+        class="mt-4 sm:mt-5 text-base sm:text-lg text-[#777777] leading-relaxed"
+        data-anim="services-subcopy"
+      >
+        From complete full-stack applications to focused landing pages and portfolios—engineered cleanly from backend to UI.
+      </p>
+    </div>
+
+    <!-- 4 Elegant Service Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8" data-anim="services-grid">
+      
+        <a
+          href="#contact"
+          data-select-service="Full-Stack Development"
+          data-anim="service-card"
+          data-service-index="0"
+          class="service-card group bg-white border border-[#EAEAEA] hover:border-[#1647FF] rounded-2xl p-5 sm:p-8 lg:p-10 flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-[0_18px_40px_rgba(22,71,255,0.08)] will-change-transform"
+        >
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5 sm:mb-7">
+              <!-- Bespoke 3D PBR Icon (animated independently) -->
+              <div
+                class="icon-3d-stage w-16 h-16 sm:w-20 sm:h-20 will-change-transform"
+                data-anim="service-icon-box"
+              >
+                <img
+                  src="./assets/icons-3d/service-development.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img w-full h-full object-contain will-change-transform"
+                  data-anim="service-icon-img"
+                />
+              </div>
+
+              <span
+                class="font-display text-sm font-bold text-[#777777] tracking-wider pt-1"
+                data-anim="service-number"
+              >
+                01
+              </span>
+            </div>
+
+            <h3
+              class="font-display text-xl sm:text-[1.75rem] font-bold tracking-tight text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+              data-anim="service-title"
+            >
+              Full-Stack Development
+            </h3>
+
+            <p
+              class="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-[#777777]"
+              data-anim="service-desc"
+            >
+              Custom web applications, APIs, databases, and business websites engineered end-to-end for speed, scalability, mobile responsiveness, and clean SEO structure.
+            </p>
+          </div>
+
+          <!-- Arrow Interaction -->
+          <div
+            class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-[#EAEAEA] flex items-center justify-between text-sm sm:text-base font-semibold text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+            data-anim="service-footer"
+          >
+            <span>Discuss this service</span>
+            <svg
+              class="w-5 h-5 will-change-transform"
+              data-anim="service-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </div>
+        </a>
+      
+        <a
+          href="#contact"
+          data-select-service="Website Redesign"
+          data-anim="service-card"
+          data-service-index="1"
+          class="service-card group bg-white border border-[#EAEAEA] hover:border-[#1647FF] rounded-2xl p-5 sm:p-8 lg:p-10 flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-[0_18px_40px_rgba(22,71,255,0.08)] will-change-transform"
+        >
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5 sm:mb-7">
+              <!-- Bespoke 3D PBR Icon (animated independently) -->
+              <div
+                class="icon-3d-stage w-16 h-16 sm:w-20 sm:h-20 will-change-transform"
+                data-anim="service-icon-box"
+              >
+                <img
+                  src="./assets/icons-3d/service-redesign.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img w-full h-full object-contain will-change-transform"
+                  data-anim="service-icon-img"
+                />
+              </div>
+
+              <span
+                class="font-display text-sm font-bold text-[#777777] tracking-wider pt-1"
+                data-anim="service-number"
+              >
+                02
+              </span>
+            </div>
+
+            <h3
+              class="font-display text-xl sm:text-[1.75rem] font-bold tracking-tight text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+              data-anim="service-title"
+            >
+              Website Redesign
+            </h3>
+
+            <p
+              class="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-[#777777]"
+              data-anim="service-desc"
+            >
+              Transforming outdated or cluttered websites into modern, structured digital experiences backed by clean frontend and backend architecture.
+            </p>
+          </div>
+
+          <!-- Arrow Interaction -->
+          <div
+            class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-[#EAEAEA] flex items-center justify-between text-sm sm:text-base font-semibold text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+            data-anim="service-footer"
+          >
+            <span>Discuss this service</span>
+            <svg
+              class="w-5 h-5 will-change-transform"
+              data-anim="service-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </div>
+        </a>
+      
+        <a
+          href="#contact"
+          data-select-service="Landing Pages"
+          data-anim="service-card"
+          data-service-index="2"
+          class="service-card group bg-white border border-[#EAEAEA] hover:border-[#1647FF] rounded-2xl p-5 sm:p-8 lg:p-10 flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-[0_18px_40px_rgba(22,71,255,0.08)] will-change-transform"
+        >
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5 sm:mb-7">
+              <!-- Bespoke 3D PBR Icon (animated independently) -->
+              <div
+                class="icon-3d-stage w-16 h-16 sm:w-20 sm:h-20 will-change-transform"
+                data-anim="service-icon-box"
+              >
+                <img
+                  src="./assets/icons-3d/service-landing.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img w-full h-full object-contain will-change-transform"
+                  data-anim="service-icon-img"
+                />
+              </div>
+
+              <span
+                class="font-display text-sm font-bold text-[#777777] tracking-wider pt-1"
+                data-anim="service-number"
+              >
+                03
+              </span>
+            </div>
+
+            <h3
+              class="font-display text-xl sm:text-[1.75rem] font-bold tracking-tight text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+              data-anim="service-title"
+            >
+              Landing Pages
+            </h3>
+
+            <p
+              class="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-[#777777]"
+              data-anim="service-desc"
+            >
+              Focused, high-clarity pages built around a single offer, product launch, or campaign to guide visitors smoothly toward action.
+            </p>
+          </div>
+
+          <!-- Arrow Interaction -->
+          <div
+            class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-[#EAEAEA] flex items-center justify-between text-sm sm:text-base font-semibold text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+            data-anim="service-footer"
+          >
+            <span>Discuss this service</span>
+            <svg
+              class="w-5 h-5 will-change-transform"
+              data-anim="service-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </div>
+        </a>
+      
+        <a
+          href="#contact"
+          data-select-service="Portfolio Websites"
+          data-anim="service-card"
+          data-service-index="3"
+          class="service-card group bg-white border border-[#EAEAEA] hover:border-[#1647FF] rounded-2xl p-5 sm:p-8 lg:p-10 flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:shadow-[0_18px_40px_rgba(22,71,255,0.08)] will-change-transform"
+        >
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-5 sm:mb-7">
+              <!-- Bespoke 3D PBR Icon (animated independently) -->
+              <div
+                class="icon-3d-stage w-16 h-16 sm:w-20 sm:h-20 will-change-transform"
+                data-anim="service-icon-box"
+              >
+                <img
+                  src="./assets/icons-3d/service-portfolio.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img w-full h-full object-contain will-change-transform"
+                  data-anim="service-icon-img"
+                />
+              </div>
+
+              <span
+                class="font-display text-sm font-bold text-[#777777] tracking-wider pt-1"
+                data-anim="service-number"
+              >
+                04
+              </span>
+            </div>
+
+            <h3
+              class="font-display text-xl sm:text-[1.75rem] font-bold tracking-tight text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+              data-anim="service-title"
+            >
+              Portfolio Websites
+            </h3>
+
+            <p
+              class="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-[#777777]"
+              data-anim="service-desc"
+            >
+              Tailored personal and studio portfolios designed to showcase work cleanly, establish credibility, and make inquiries effortless.
+            </p>
+          </div>
+
+          <!-- Arrow Interaction -->
+          <div
+            class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-[#EAEAEA] flex items-center justify-between text-sm sm:text-base font-semibold text-[#101010] group-hover:text-[#1647FF] transition-colors duration-200"
+            data-anim="service-footer"
+          >
+            <span>Discuss this service</span>
+            <svg
+              class="w-5 h-5 will-change-transform"
+              data-anim="service-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </div>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+      <section id="projects" class="py-16 sm:py-24 lg:py-32 bg-white border-b border-[#EAEAEA]">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <!-- Section Header -->
+    <div
+      class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 mb-9 sm:mb-12 lg:mb-10"
+      data-anim="projects-header"
+    >
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-3 mb-3.5 sm:mb-4" data-anim="projects-eyebrow-wrap">
+          <span
+            class="block h-[2px] w-8 bg-[#1647FF] origin-left will-change-transform"
+            data-anim="projects-rule"
+            aria-hidden="true"
+          ></span>
+          <p
+            class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF]"
+            data-anim="projects-eyebrow"
+          >
+            03 — Selected Projects
+          </p>
+        </div>
+        <h2
+          class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.12] text-[#101010]"
+          data-anim="projects-heading"
+        >
+          Selected work, built for real businesses and creators.
+        </h2>
+      </div>
+      <p
+        class="text-sm sm:text-base text-[#777777] max-w-md lg:text-right"
+        data-anim="projects-subcopy"
+      >
+        Real websites, storefronts, portfolios, and full-stack web applications engineered end-to-end.
+      </p>
+    </div>
+
+    <!-- Pinned Showcase Stage on Desktop (>= 1024px animated when viewport height fits); vertical stack on Mobile / Reduced Motion -->
+    <div data-anim="projects-stage">
+      <!-- Intuitive Desktop Horizontal Navigation Console (activated via JS in desktop pinned mode) -->
+      <div
+        class="hidden items-center justify-between gap-4 lg:gap-6 pb-3.5 mb-4 border-b border-[#EAEAEA]"
+        data-anim="projects-nav-bar"
+        aria-label="Project showcase navigation"
+      >
+        <!-- Active Project Counter & Title -->
+        <div class="flex items-center gap-3.5 shrink-0">
+          <div class="font-display text-sm font-extrabold tracking-wider text-[#101010] tabular-nums whitespace-nowrap">
+            <span class="text-[#1647FF]" data-anim="projects-counter-current">01</span>
+            <span class="text-[#777777] mx-1">/</span>
+            <span class="text-[#777777]">05</span>
+          </div>
+          <span class="hidden xl:inline-block h-4 w-px bg-[#EAEAEA]" aria-hidden="true"></span>
+          <span
+            class="hidden xl:inline-block text-xs font-semibold uppercase tracking-[0.12em] text-[#777777] truncate max-w-[230px]"
+            data-anim="projects-active-label"
+          >
+            Editor Portfolio
+          </span>
+        </div>
+
+        <!-- Scrubbed Horizontal Progress Indicator -->
+        <div class="flex-1 min-w-[100px] max-w-sm flex items-center">
+          <div
+            class="relative h-[3px] w-full rounded-full bg-[#EAEAEA] overflow-hidden"
+            aria-hidden="true"
+          >
+            <div
+              class="absolute inset-0 bg-[#1647FF] origin-left will-change-transform"
+              data-anim="projects-progress-fill"
+              style="transform: scaleX(0);"
+            ></div>
+          </div>
+        </div>
+
+        <!-- Clickable Project Index Buttons (01..0N) -->
+        <div class="flex items-center flex-nowrap gap-1.5 sm:gap-2 shrink-0" role="group" aria-label="Jump to project">
+          
+            <button
+              type="button"
+              data-anim="projects-jump-btn"
+              data-project-index="0"
+              data-active="true"
+              aria-label="View project 01: Editor Portfolio"
+              aria-pressed="true"
+              class="px-3 py-1.5 rounded-lg text-xs font-display font-bold tracking-wider border transition-colors duration-200 cursor-pointer whitespace-nowrap bg-[#1647FF] border-[#1647FF] text-white"
+            >
+              01
+            </button>
+          
+            <button
+              type="button"
+              data-anim="projects-jump-btn"
+              data-project-index="1"
+              data-active="false"
+              aria-label="View project 02: MAZENTIH Theme"
+              aria-pressed="false"
+              class="px-3 py-1.5 rounded-lg text-xs font-display font-bold tracking-wider border transition-colors duration-200 cursor-pointer whitespace-nowrap bg-[#FAFAFA] border-[#EAEAEA] text-[#101010] hover:border-[#1647FF] hover:text-[#1647FF]"
+            >
+              02
+            </button>
+          
+            <button
+              type="button"
+              data-anim="projects-jump-btn"
+              data-project-index="2"
+              data-active="false"
+              aria-label="View project 03: MAZENTIH New"
+              aria-pressed="false"
+              class="px-3 py-1.5 rounded-lg text-xs font-display font-bold tracking-wider border transition-colors duration-200 cursor-pointer whitespace-nowrap bg-[#FAFAFA] border-[#EAEAEA] text-[#101010] hover:border-[#1647FF] hover:text-[#1647FF]"
+            >
+              03
+            </button>
+          
+            <button
+              type="button"
+              data-anim="projects-jump-btn"
+              data-project-index="3"
+              data-active="false"
+              aria-label="View project 04: Stock Management"
+              aria-pressed="false"
+              class="px-3 py-1.5 rounded-lg text-xs font-display font-bold tracking-wider border transition-colors duration-200 cursor-pointer whitespace-nowrap bg-[#FAFAFA] border-[#EAEAEA] text-[#101010] hover:border-[#1647FF] hover:text-[#1647FF]"
+            >
+              04
+            </button>
+          
+            <button
+              type="button"
+              data-anim="projects-jump-btn"
+              data-project-index="4"
+              data-active="false"
+              aria-label="View project 05: F1 Moving Company"
+              aria-pressed="false"
+              class="px-3 py-1.5 rounded-lg text-xs font-display font-bold tracking-wider border transition-colors duration-200 cursor-pointer whitespace-nowrap bg-[#FAFAFA] border-[#EAEAEA] text-[#101010] hover:border-[#1647FF] hover:text-[#1647FF]"
+            >
+              05
+            </button>
+          
+        </div>
+      </div>
+
+      <!-- Showcase Viewport Mask -->
+      <div class="relative" data-anim="projects-viewport">
+        <!-- Project Cards Track (vertical flex stack by default; horizontal row via GSAP on desktop pinned mode) -->
+        <div
+          class="flex flex-col gap-6 sm:gap-8 lg:gap-10 will-change-transform"
+          data-anim="projects-track"
+        >
+          
+            <article
+              id="editor-portfolio"
+              data-anim="project-card"
+              data-project-index="0"
+              data-project-name="Editor Portfolio"
+              data-project-category="Portfolio Websites"
+              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+            >
+              <!-- Browser / Laptop Screenshot Frame -->
+              <div class="lg:col-span-6 xl:col-span-7">
+                <div
+                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
+                  data-anim="project-frame"
+                >
+                  <!-- Browser Top Bar -->
+                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                      iyadrebhi.com
+                    </span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
+                      01
+                    </span>
+                  </div>
+
+                  <!-- Project Screenshot -->
+                  
+                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
+                      <img
+                        src="./assets/projects/editor-portfolio.jpg"
+                        alt="Editor Portfolio website preview"
+                        loading="eager"
+                        decoding="async"
+                        class="w-full h-full object-cover object-top will-change-transform"
+                        data-anim="project-media"
+                      />
+                    </div>
+                  
+                </div>
+              </div>
+
+              <!-- Project Metadata -->
+              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+                      Portfolio Websites
+                    </span>
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
+                      Video Editing &amp; Motion Design
+                    </span>
+                  </div>
+
+                  <h3
+                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
+                    data-anim="project-title"
+                  >
+                    Editor Portfolio
+                  </h3>
+
+                  
+                    <p
+                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
+                      data-anim="project-desc"
+                    >
+                      Custom portfolio for creative video editor and motion designer Iyad Rebhi, built with curated reel sections, light/dark theme controls, and direct booking links.
+                    </p>
+                  
+
+                  <!-- Technologies -->
+                  <div class="mt-4" data-anim="project-tech-block">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
+                      Technologies
+                    </span>
+                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          HTML5
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          CSS3
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          JavaScript
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Responsive UI
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Lucide Icons
+                        </span>
+                      
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Link or Internal App Action -->
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                  
+                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
+                      <a
+                        href="https://iyadrebhi.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                      >
+                        <span>Visit Live Project</span>
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                      <a
+                        href="#contact"
+                        data-select-service="Portfolio Websites"
+                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                      >
+                        <span>Request similar</span>
+                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                    </div>
+                  
+                </div>
+              </div>
+            </article>
+          
+            <article
+              id="mazentih-theme"
+              data-anim="project-card"
+              data-project-index="1"
+              data-project-name="MAZENTIH Theme"
+              data-project-category="Full-Stack Development"
+              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+            >
+              <!-- Browser / Laptop Screenshot Frame -->
+              <div class="lg:col-span-6 xl:col-span-7">
+                <div
+                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
+                  data-anim="project-frame"
+                >
+                  <!-- Browser Top Bar -->
+                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                      mazentih.shop
+                    </span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
+                      02
+                    </span>
+                  </div>
+
+                  <!-- Project Screenshot -->
+                  
+                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
+                      <img
+                        src="./assets/projects/mazentih-shop.jpg"
+                        alt="MAZENTIH Theme website preview"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-full object-cover object-top will-change-transform"
+                        data-anim="project-media"
+                      />
+                    </div>
+                  
+                </div>
+              </div>
+
+              <!-- Project Metadata -->
+              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+                      Full-Stack Development
+                    </span>
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
+                      Apparel &amp; E-Commerce
+                    </span>
+                  </div>
+
+                  <h3
+                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
+                    data-anim="project-title"
+                  >
+                    MAZENTIH Theme
+                  </h3>
+
+                  
+                    <p
+                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
+                      data-anim="project-desc"
+                    >
+                      Custom Shopify brand storefront theme for alternative gymwear and streetwear label MAZENTIH, featuring drop highlights, announcement bars, and multi-currency browsing.
+                    </p>
+                  
+
+                  <!-- Technologies -->
+                  <div class="mt-4" data-anim="project-tech-block">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
+                      Technologies
+                    </span>
+                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Shopify
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Liquid
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          CSS3
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          JavaScript
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Responsive UI
+                        </span>
+                      
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Link or Internal App Action -->
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                  
+                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
+                      <a
+                        href="https://mazentih.shop/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                      >
+                        <span>Visit Live Project</span>
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                      <a
+                        href="#contact"
+                        data-select-service="Full-Stack Development"
+                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                      >
+                        <span>Request similar</span>
+                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                    </div>
+                  
+                </div>
+              </div>
+            </article>
+          
+            <article
+              id="mazentih-new"
+              data-anim="project-card"
+              data-project-index="2"
+              data-project-name="MAZENTIH New"
+              data-project-category="Website Redesign"
+              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+            >
+              <!-- Browser / Laptop Screenshot Frame -->
+              <div class="lg:col-span-6 xl:col-span-7">
+                <div
+                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
+                  data-anim="project-frame"
+                >
+                  <!-- Browser Top Bar -->
+                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                      mazentih.shop
+                    </span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
+                      03
+                    </span>
+                  </div>
+
+                  <!-- Project Screenshot -->
+                  
+                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
+                      <img
+                        src="./assets/projects/mazentih-shop-new.jpg"
+                        alt="MAZENTIH New website preview"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-full object-cover object-top will-change-transform"
+                        data-anim="project-media"
+                      />
+                    </div>
+                  
+                </div>
+              </div>
+
+              <!-- Project Metadata -->
+              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+                      Website Redesign
+                    </span>
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
+                      Streetwear &amp; E-Commerce
+                    </span>
+                  </div>
+
+                  <h3
+                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
+                    data-anim="project-title"
+                  >
+                    MAZENTIH New
+                  </h3>
+
+                  
+                    <p
+                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
+                      data-anim="project-desc"
+                    >
+                      Dark-editorial Shopify storefront redesign for MAZENTIH, elevating brand presence with high-contrast drop storytelling, custom typography, and streamlined collection navigation.
+                    </p>
+                  
+
+                  <!-- Technologies -->
+                  <div class="mt-4" data-anim="project-tech-block">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
+                      Technologies
+                    </span>
+                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Shopify
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Liquid
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          CSS3
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          JavaScript
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Storefront UX
+                        </span>
+                      
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Link or Internal App Action -->
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                  
+                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
+                      <a
+                        href="https://mazentih.shop/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                      >
+                        <span>Visit Live Project</span>
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                      <a
+                        href="#contact"
+                        data-select-service="Website Redesign"
+                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                      >
+                        <span>Request similar</span>
+                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                    </div>
+                  
+                </div>
+              </div>
+            </article>
+          
+            <article
+              id="stock-management"
+              data-anim="project-card"
+              data-project-index="3"
+              data-project-name="Stock Management"
+              data-project-category="Full-Stack Development"
+              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+            >
+              <!-- Browser / Laptop Screenshot Frame -->
+              <div class="lg:col-span-6 xl:col-span-7">
+                <div
+                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
+                  data-anim="project-frame"
+                >
+                  <!-- Browser Top Bar -->
+                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                      Private Web Application
+                    </span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
+                      04
+                    </span>
+                  </div>
+
+                  <!-- Project Screenshot -->
+                  
+                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
+                      <img
+                        src="./assets/projects/stock-management.png"
+                        alt="Stock Management website preview"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-full object-cover object-top will-change-transform"
+                        data-anim="project-media"
+                      />
+                    </div>
+                  
+                </div>
+              </div>
+
+              <!-- Project Metadata -->
+              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+                      Full-Stack Development
+                    </span>
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
+                      Inventory &amp; Operations
+                    </span>
+                  </div>
+
+                  <h3
+                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
+                    data-anim="project-title"
+                  >
+                    Stock Management
+                  </h3>
+
+                  
+                    <p
+                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
+                      data-anim="project-desc"
+                    >
+                      Arabic RTL internal inventory management dashboard built for gym operations, covering products, stock tracking, debts, reports, activity logs, and role-based user permissions.
+                    </p>
+                  
+
+                  <!-- Technologies -->
+                  <div class="mt-4" data-anim="project-tech-block">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
+                      Technologies
+                    </span>
+                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          HTML5
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          CSS3
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          JavaScript
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Node.js
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          RTL Dashboard UI
+                        </span>
+                      
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Link or Internal App Action -->
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                  
+                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2 sm:gap-3">
+                      <span class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#777777] py-1">
+                        <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                        <span>Private / Internal Web App</span>
+                      </span>
+                      <a
+                        href="#contact"
+                        data-select-service="Full-Stack Development"
+                        class="inline-flex items-center gap-2 min-h-[44px] py-2 text-sm font-semibold text-[#1647FF] hover:underline whitespace-nowrap"
+                      >
+                        <span>Request a similar build</span>
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                    </div>
+                  
+                </div>
+              </div>
+            </article>
+          
+            <article
+              id="f1-moving-company"
+              data-anim="project-card"
+              data-project-index="4"
+              data-project-name="F1 Moving Company"
+              data-project-category="Landing Pages"
+              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+            >
+              <!-- Browser / Laptop Screenshot Frame -->
+              <div class="lg:col-span-6 xl:col-span-7">
+                <div
+                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
+                  data-anim="project-frame"
+                >
+                  <!-- Browser Top Bar -->
+                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                      f1-moving.com
+                    </span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
+                      05
+                    </span>
+                  </div>
+
+                  <!-- Project Screenshot -->
+                  
+                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
+                      <img
+                        src="./assets/projects/f1-moving.jpg"
+                        alt="F1 Moving Company website preview"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-full object-cover object-top will-change-transform"
+                        data-anim="project-media"
+                      />
+                    </div>
+                  
+                </div>
+              </div>
+
+              <!-- Project Metadata -->
+              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+                      Landing Pages
+                    </span>
+                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
+                      Moving &amp; Logistics · Dallas–Fort Worth
+                    </span>
+                  </div>
+
+                  <h3
+                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
+                    data-anim="project-title"
+                  >
+                    F1 Moving Company
+                  </h3>
+
+                  
+                    <p
+                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
+                      data-anim="project-desc"
+                    >
+                      Conversion-focused service website for Dallas–Fort Worth moving company F1 Moving, pairing clear residential and commercial offerings with an immediate quote request form.
+                    </p>
+                  
+
+                  <!-- Technologies -->
+                  <div class="mt-4" data-anim="project-tech-block">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
+                      Technologies
+                    </span>
+                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Framer
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Responsive UI
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Lead Capture UX
+                        </span>
+                      
+                        <span
+                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
+                          data-anim="project-tech-item"
+                        >
+                          Local SEO
+                        </span>
+                      
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Link or Internal App Action -->
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                  
+                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
+                      <a
+                        href="https://f1-moving.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                      >
+                        <span>Visit Live Project</span>
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                      <a
+                        href="#contact"
+                        data-select-service="Landing Pages"
+                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                      >
+                        <span>Request similar</span>
+                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7M7 7h10v10"/>
+                        </svg>
+                      </a>
+                    </div>
+                  
+                </div>
+              </div>
+            </article>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section id="why" class="py-16 sm:py-24 lg:py-32 bg-[#FAFAFA] border-b border-[#EAEAEA] overflow-x-clip">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="max-w-3xl mb-8 sm:mb-12" data-anim="why-header">
+      <div class="flex items-center gap-4 mb-3.5 sm:mb-4">
+        <p data-anim="why-eyebrow" class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF]">
+          04 — Why Djamel
+        </p>
+        <span data-anim="why-rule" class="block h-px w-12 sm:w-16 bg-[#1647FF]/40 origin-left" aria-hidden="true"></span>
+      </div>
+      <h2 data-anim="why-heading" class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.08] text-[#101010]">
+        Dependable craft, without agency overhead.
+      </h2>
+    </div>
+
+    <!-- Editorial Typography Manifesto (progressive scroll-scrubbed reveal) -->
+    <div
+      data-anim="why-manifesto-wrap"
+      class="relative border-t border-b border-[#EAEAEA] py-8 sm:py-12 lg:py-16 mb-10 sm:mb-14 lg:mb-16"
+    >
+      <p
+        data-anim="why-manifesto"
+        class="font-display font-bold text-[1.45rem] sm:text-4xl lg:text-[2.75rem] tracking-[-0.03em] leading-[1.28] sm:leading-[1.22] text-[#101010] max-w-5xl"
+      >
+        Every project is engineered with
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">dependable craft</span>
+        and
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">direct communication</span>
+        — uniting
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">clean full-stack code</span>,
+        responsive UI, and
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">business clarity</span>
+        so your product performs reliably from frontend to backend.
+      </p>
+      <span
+        data-anim="why-manifesto-progress"
+        class="pointer-events-none absolute left-0 bottom-[-1px] h-[2px] w-full bg-[#1647FF] origin-left will-change-transform"
+        aria-hidden="true"
+      ></span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8" data-anim="why-cards">
+      
+        <article
+          data-anim="why-card"
+          data-card-index="0"
+          class="bg-white border border-[#EAEAEA] hover:border-[#1647FF]/40 rounded-2xl p-6 sm:p-8 lg:p-10 transition-colors will-change-transform"
+        >
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5 sm:gap-4">
+              <div
+                data-anim="why-icon"
+                class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+              >
+                <img
+                  src="./assets/icons-3d/why-communication.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img"
+                />
+              </div>
+              <span
+                data-anim="why-badge"
+                class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#EAF1FF] text-[#1647FF] font-display text-sm font-extrabold will-change-transform"
+              >
+                01
+              </span>
+            </div>
+            <span
+              data-anim="why-card-accent"
+              class="block h-[2px] w-8 bg-[#1647FF]/25 origin-right"
+              aria-hidden="true"
+            ></span>
+          </div>
+          <h3 class="mt-5 sm:mt-6 font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+            Direct Full-Stack Communication
+          </h3>
+          <p class="mt-2.5 sm:mt-3 text-base sm:text-lg leading-relaxed text-[#777777]">
+            You speak directly with Djamel—the developer architecting your UI, server logic, and integrations—with no account managers and faster decisions.
+          </p>
+        </article>
+      
+        <article
+          data-anim="why-card"
+          data-card-index="1"
+          class="bg-white border border-[#EAEAEA] hover:border-[#1647FF]/40 rounded-2xl p-6 sm:p-8 lg:p-10 transition-colors will-change-transform"
+        >
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5 sm:gap-4">
+              <div
+                data-anim="why-icon"
+                class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+              >
+                <img
+                  src="./assets/icons-3d/why-code.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img"
+                />
+              </div>
+              <span
+                data-anim="why-badge"
+                class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#EAF1FF] text-[#1647FF] font-display text-sm font-extrabold will-change-transform"
+              >
+                02
+              </span>
+            </div>
+            <span
+              data-anim="why-card-accent"
+              class="block h-[2px] w-8 bg-[#1647FF]/25 origin-right"
+              aria-hidden="true"
+            ></span>
+          </div>
+          <h3 class="mt-5 sm:mt-6 font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+            Clean, Scalable Full-Stack Code
+          </h3>
+          <p class="mt-2.5 sm:mt-3 text-base sm:text-lg leading-relaxed text-[#777777]">
+            Structured frontend interfaces, modular server routes, and clean database logic built without bloated page builders or brittle dependencies.
+          </p>
+        </article>
+      
+        <article
+          data-anim="why-card"
+          data-card-index="2"
+          class="bg-white border border-[#EAEAEA] hover:border-[#1647FF]/40 rounded-2xl p-6 sm:p-8 lg:p-10 transition-colors will-change-transform"
+        >
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5 sm:gap-4">
+              <div
+                data-anim="why-icon"
+                class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+              >
+                <img
+                  src="./assets/icons-3d/why-speed.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img"
+                />
+              </div>
+              <span
+                data-anim="why-badge"
+                class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#EAF1FF] text-[#1647FF] font-display text-sm font-extrabold will-change-transform"
+              >
+                03
+              </span>
+            </div>
+            <span
+              data-anim="why-card-accent"
+              class="block h-[2px] w-8 bg-[#1647FF]/25 origin-right"
+              aria-hidden="true"
+            ></span>
+          </div>
+          <h3 class="mt-5 sm:mt-6 font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+            Speed &amp; Technical SEO First
+          </h3>
+          <p class="mt-2.5 sm:mt-3 text-base sm:text-lg leading-relaxed text-[#777777]">
+            Semantic markup, optimized server responses, lean assets, and fast page loads engineered for both visitors and search engines.
+          </p>
+        </article>
+      
+        <article
+          data-anim="why-card"
+          data-card-index="3"
+          class="bg-white border border-[#EAEAEA] hover:border-[#1647FF]/40 rounded-2xl p-6 sm:p-8 lg:p-10 transition-colors will-change-transform"
+        >
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5 sm:gap-4">
+              <div
+                data-anim="why-icon"
+                class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+              >
+                <img
+                  src="./assets/icons-3d/why-hierarchy.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img"
+                />
+              </div>
+              <span
+                data-anim="why-badge"
+                class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#EAF1FF] text-[#1647FF] font-display text-sm font-extrabold will-change-transform"
+              >
+                04
+              </span>
+            </div>
+            <span
+              data-anim="why-card-accent"
+              class="block h-[2px] w-8 bg-[#1647FF]/25 origin-right"
+              aria-hidden="true"
+            ></span>
+          </div>
+          <h3 class="mt-5 sm:mt-6 font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+            Purposeful Visual Hierarchy
+          </h3>
+          <p class="mt-2.5 sm:mt-3 text-base sm:text-lg leading-relaxed text-[#777777]">
+            Every screen, workflow, headline, and call-to-action is arranged to make complex products clear and effortless to use.
+          </p>
+        </article>
+      
+    </div>
+  </div>
+</section>
+
+      <section id="process" class="py-16 sm:py-24 lg:py-32 bg-white border-b border-[#EAEAEA]">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="max-w-3xl mb-10 sm:mb-14 lg:mb-16" data-anim="process-header">
+      <p data-anim="process-eyebrow" class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF] mb-3.5 sm:mb-4">
+        05 — Development Process
+      </p>
+      <h2 data-anim="process-heading" class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.08] text-[#101010]">
+        A clear path from first call to launch.
+      </h2>
+      <p data-anim="process-sub" class="mt-4 sm:mt-5 text-base sm:text-lg text-[#777777] leading-relaxed">
+        From system architecture and interface structure to full-stack development and launch—every stage has clear deliverables so you always know what comes next.
+      </p>
+    </div>
+
+    <div data-anim="process-timeline">
+      <!-- Desktop horizontal connecting timeline track -->
+      <div class="hidden lg:block relative mb-8" aria-hidden="true">
+        <div class="relative h-5 flex items-center">
+          <div class="w-full h-[2px] bg-[#EAEAEA] relative overflow-hidden rounded-full">
+            <div
+              data-anim="process-line"
+              class="absolute inset-0 bg-[#1647FF] origin-left will-change-transform"
+            ></div>
+          </div>
+          <div class="absolute inset-0 grid grid-cols-4 gap-7 pointer-events-none">
+            
+              <div class="flex items-center pl-8">
+                <span
+                  data-anim="process-node"
+                  class="w-3.5 h-3.5 rounded-full bg-[#1647FF] ring-4 ring-white border-2 border-[#1647FF] will-change-transform"
+                ></span>
+              </div>
+            
+              <div class="flex items-center pl-8">
+                <span
+                  data-anim="process-node"
+                  class="w-3.5 h-3.5 rounded-full bg-[#1647FF] ring-4 ring-white border-2 border-[#1647FF] will-change-transform"
+                ></span>
+              </div>
+            
+              <div class="flex items-center pl-8">
+                <span
+                  data-anim="process-node"
+                  class="w-3.5 h-3.5 rounded-full bg-[#1647FF] ring-4 ring-white border-2 border-[#1647FF] will-change-transform"
+                ></span>
+              </div>
+            
+              <div class="flex items-center pl-8">
+                <span
+                  data-anim="process-node"
+                  class="w-3.5 h-3.5 rounded-full bg-[#1647FF] ring-4 ring-white border-2 border-[#1647FF] will-change-transform"
+                ></span>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7">
+        
+          <article
+            data-anim="process-card"
+            class="group relative bg-white border border-[#EAEAEA] rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-[#1647FF]/50 transition-colors will-change-transform"
+          >
+            <span
+              data-anim="process-mobile-bar"
+              class="lg:hidden absolute left-0 top-6 bottom-6 w-[3px] rounded-r-full bg-[#1647FF] origin-top will-change-transform"
+              aria-hidden="true"
+            ></span>
+            <div>
+              <div class="flex items-center justify-between gap-4 pb-4 mb-4 sm:pb-6 sm:mb-6 border-b border-[#EAEAEA]">
+                <div class="flex flex-col gap-1">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-[#777777]">
+                    Stage
+                  </span>
+                  <span
+                    data-anim="process-step"
+                    class="font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#1647FF] inline-block origin-left will-change-transform"
+                  >
+                    01
+                  </span>
+                </div>
+                <div
+                  data-anim="process-icon"
+                  class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+                >
+                  <img
+                    src="./assets/icons-3d/process-discovery.png"
+                    alt=""
+                    aria-hidden="true"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    class="icon-3d-img"
+                  />
+                </div>
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+                Discovery &amp; Technical Scope
+              </h3>
+              <p class="mt-2.5 sm:mt-3 text-base leading-relaxed text-[#777777]">
+                We clarify your business goals, user flows, data requirements, and timeline so the project starts with a concrete full-stack plan.
+              </p>
+            </div>
+          </article>
+        
+          <article
+            data-anim="process-card"
+            class="group relative bg-white border border-[#EAEAEA] rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-[#1647FF]/50 transition-colors will-change-transform"
+          >
+            <span
+              data-anim="process-mobile-bar"
+              class="lg:hidden absolute left-0 top-6 bottom-6 w-[3px] rounded-r-full bg-[#1647FF] origin-top will-change-transform"
+              aria-hidden="true"
+            ></span>
+            <div>
+              <div class="flex items-center justify-between gap-4 pb-4 mb-4 sm:pb-6 sm:mb-6 border-b border-[#EAEAEA]">
+                <div class="flex flex-col gap-1">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-[#777777]">
+                    Stage
+                  </span>
+                  <span
+                    data-anim="process-step"
+                    class="font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#1647FF] inline-block origin-left will-change-transform"
+                  >
+                    02
+                  </span>
+                </div>
+                <div
+                  data-anim="process-icon"
+                  class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+                >
+                  <img
+                    src="./assets/icons-3d/process-design.png"
+                    alt=""
+                    aria-hidden="true"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    class="icon-3d-img"
+                  />
+                </div>
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+                Architecture &amp; Visual Direction
+              </h3>
+              <p class="mt-2.5 sm:mt-3 text-base leading-relaxed text-[#777777]">
+                Before writing production code, we map out interface hierarchy, responsive layouts, backend endpoints, and clean data structures.
+              </p>
+            </div>
+          </article>
+        
+          <article
+            data-anim="process-card"
+            class="group relative bg-white border border-[#EAEAEA] rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-[#1647FF]/50 transition-colors will-change-transform"
+          >
+            <span
+              data-anim="process-mobile-bar"
+              class="lg:hidden absolute left-0 top-6 bottom-6 w-[3px] rounded-r-full bg-[#1647FF] origin-top will-change-transform"
+              aria-hidden="true"
+            ></span>
+            <div>
+              <div class="flex items-center justify-between gap-4 pb-4 mb-4 sm:pb-6 sm:mb-6 border-b border-[#EAEAEA]">
+                <div class="flex flex-col gap-1">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-[#777777]">
+                    Stage
+                  </span>
+                  <span
+                    data-anim="process-step"
+                    class="font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#1647FF] inline-block origin-left will-change-transform"
+                  >
+                    03
+                  </span>
+                </div>
+                <div
+                  data-anim="process-icon"
+                  class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+                >
+                  <img
+                    src="./assets/icons-3d/process-build.png"
+                    alt=""
+                    aria-hidden="true"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    class="icon-3d-img"
+                  />
+                </div>
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+                Full-Stack Build &amp; Optimization
+              </h3>
+              <p class="mt-2.5 sm:mt-3 text-base leading-relaxed text-[#777777]">
+                Your frontend and backend are built with clean, modular code, tested across devices, and tuned for speed, security, and accessibility.
+              </p>
+            </div>
+          </article>
+        
+          <article
+            data-anim="process-card"
+            class="group relative bg-white border border-[#EAEAEA] rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-[#1647FF]/50 transition-colors will-change-transform"
+          >
+            <span
+              data-anim="process-mobile-bar"
+              class="lg:hidden absolute left-0 top-6 bottom-6 w-[3px] rounded-r-full bg-[#1647FF] origin-top will-change-transform"
+              aria-hidden="true"
+            ></span>
+            <div>
+              <div class="flex items-center justify-between gap-4 pb-4 mb-4 sm:pb-6 sm:mb-6 border-b border-[#EAEAEA]">
+                <div class="flex flex-col gap-1">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-[#777777]">
+                    Stage
+                  </span>
+                  <span
+                    data-anim="process-step"
+                    class="font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#1647FF] inline-block origin-left will-change-transform"
+                  >
+                    04
+                  </span>
+                </div>
+                <div
+                  data-anim="process-icon"
+                  class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+                >
+                  <img
+                    src="./assets/icons-3d/process-launch.png"
+                    alt=""
+                    aria-hidden="true"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    class="icon-3d-img"
+                  />
+                </div>
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+                Review, Launch &amp; Handover
+              </h3>
+              <p class="mt-2.5 sm:mt-3 text-base leading-relaxed text-[#777777]">
+                After final QA and cross-browser checks, we deploy smoothly and ensure you have everything needed to run and grow your platform.
+              </p>
+            </div>
+          </article>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section id="technologies" class="py-16 sm:py-24 lg:py-32 bg-[#FAFAFA] border-b border-[#EAEAEA]">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 mb-10 sm:mb-14 lg:mb-16" data-anim="tech-header">
+      <div class="max-w-2xl">
+        <p data-anim="tech-eyebrow" class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF] mb-3.5 sm:mb-4">
+          06 — Technologies
+        </p>
+        <h2 data-anim="tech-heading" class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.08] text-[#101010]">
+          Proven full-stack technologies built to scale.
+        </h2>
+      </div>
+      <p data-anim="tech-sub" class="text-base sm:text-lg text-[#777777] max-w-md">
+        A focused frontend and backend stack chosen for speed, reliability, maintainability, and clean production performance.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5" data-anim="tech-grid">
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-html5.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            HTML5
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            Semantic &amp; accessible UI structure
+          </p>
+        </div>
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-css3.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            CSS3
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            Modern layouts &amp; responsive precision
+          </p>
+        </div>
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-javascript.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            JavaScript
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            Frontend interactivity &amp; full-stack logic
+          </p>
+        </div>
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-nodejs.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            Node.js
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            Scalable server-side runtime &amp; APIs
+          </p>
+        </div>
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-express.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            Express.js
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            REST APIs, routing &amp; backend architecture
+          </p>
+        </div>
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-ejs.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            EJS
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            Server-rendered modular templates
+          </p>
+        </div>
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-tailwind.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            Tailwind CSS
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            Consistent design-system styling
+          </p>
+        </div>
+      
+        <div
+          data-anim="tech-card"
+          class="group bg-white border border-[#EAEAEA] hover:border-[#1647FF]/50 rounded-2xl p-4 sm:p-6 lg:p-7 transition-colors will-change-transform"
+        >
+          <div
+            data-anim="tech-icon"
+            class="icon-3d-stage w-12 h-12 sm:w-14 sm:h-14 mb-3 sm:mb-5 will-change-transform"
+          >
+            <img
+              src="./assets/icons-3d/tech-seo.png"
+              alt=""
+              aria-hidden="true"
+              width="56"
+              height="56"
+              loading="lazy"
+              decoding="async"
+              class="icon-3d-img"
+            />
+          </div>
+          <h3 class="font-display text-[0.95rem] min-[375px]:text-lg sm:text-xl font-bold leading-snug text-[#101010] break-words">
+            SEO &amp; Performance
+          </h3>
+          <p class="mt-1.5 sm:mt-2 text-xs min-[375px]:text-sm sm:text-base leading-relaxed text-[#777777]">
+            Fast loads, clean APIs &amp; search readiness
+          </p>
+        </div>
+      
+    </div>
+  </div>
+</section>
+
+      <section id="faq" class="py-16 sm:py-24 lg:py-32 bg-white border-b border-[#EAEAEA]">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-start">
+      <div class="lg:col-span-4 lg:sticky lg:top-40" data-anim="faq-header">
+        <p data-anim="faq-eyebrow" class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF] mb-3.5 sm:mb-4">
+          07 — FAQ
+        </p>
+        <h2 data-anim="faq-heading" class="font-display font-extrabold text-[2rem] sm:text-5xl tracking-[-0.035em] leading-[1.08] text-[#101010]">
+          Common questions.
+        </h2>
+        <p data-anim="faq-sub" class="mt-4 sm:mt-5 text-base sm:text-lg text-[#777777] leading-relaxed">
+          Straightforward answers about building your website or full-stack application with Djamel.
+        </p>
+      </div>
+
+      <div class="lg:col-span-8" data-anim="faq-list">
+        
+          <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+          <div
+            class="faq-item will-change-transform"
+            data-open="true"
+            data-anim="faq-row"
+          >
+            <button
+              type="button"
+              class="faq-trigger w-full py-5 sm:py-7 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+              aria-expanded="true"
+              aria-controls="faq-panel-0"
+            >
+              <span class="font-display text-lg sm:text-xl font-bold text-[#101010] group-hover:text-[#1647FF] transition-colors">
+                What types of projects does Djamel build?
+              </span>
+              <span class="w-10 h-10 rounded-full bg-[#EAF1FF] text-[#1647FF] flex items-center justify-center shrink-0">
+                <svg
+                  class="faq-chevron w-5 h-5 transition-transform duration-200"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </span>
+            </button>
+
+            <div id="faq-panel-0" class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="pb-6 sm:pb-7 pr-0 sm:pr-8 text-base sm:text-lg leading-relaxed text-[#777777]">
+                  Djamel Eddine focuses on four core areas: custom Full-Stack Development (web applications, dashboards, APIs, and business websites), Website Redesigns, focused Landing Pages, and Portfolio Websites for businesses and professionals.
+                </p>
+              </div>
+            </div>
+          </div>
+        
+          <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+          <div
+            class="faq-item will-change-transform"
+            data-open="false"
+            data-anim="faq-row"
+          >
+            <button
+              type="button"
+              class="faq-trigger w-full py-5 sm:py-7 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+              aria-expanded="false"
+              aria-controls="faq-panel-1"
+            >
+              <span class="font-display text-lg sm:text-xl font-bold text-[#101010] group-hover:text-[#1647FF] transition-colors">
+                How do we start a project together?
+              </span>
+              <span class="w-10 h-10 rounded-full bg-[#EAF1FF] text-[#1647FF] flex items-center justify-center shrink-0">
+                <svg
+                  class="faq-chevron w-5 h-5 transition-transform duration-200"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </span>
+            </button>
+
+            <div id="faq-panel-1" class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="pb-6 sm:pb-7 pr-0 sm:pr-8 text-base sm:text-lg leading-relaxed text-[#777777]">
+                  Send a short message via the contact form, email, or WhatsApp outlining what you need. Djamel will review your goals, clarify technical scope and timeline, and agree on the next steps before any work begins.
+                </p>
+              </div>
+            </div>
+          </div>
+        
+          <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+          <div
+            class="faq-item will-change-transform"
+            data-open="false"
+            data-anim="faq-row"
+          >
+            <button
+              type="button"
+              class="faq-trigger w-full py-5 sm:py-7 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+              aria-expanded="false"
+              aria-controls="faq-panel-2"
+            >
+              <span class="font-display text-lg sm:text-xl font-bold text-[#101010] group-hover:text-[#1647FF] transition-colors">
+                Will my website or web app work properly on mobile phones and tablets?
+              </span>
+              <span class="w-10 h-10 rounded-full bg-[#EAF1FF] text-[#1647FF] flex items-center justify-center shrink-0">
+                <svg
+                  class="faq-chevron w-5 h-5 transition-transform duration-200"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </span>
+            </button>
+
+            <div id="faq-panel-2" class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="pb-6 sm:pb-7 pr-0 sm:pr-8 text-base sm:text-lg leading-relaxed text-[#777777]">
+                  Yes. Every website and web application is built with dedicated mobile and tablet responsiveness—not just a scaled-down desktop screen—so navigation, forms, and workflows feel natural everywhere.
+                </p>
+              </div>
+            </div>
+          </div>
+        
+          <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+          <div
+            class="faq-item will-change-transform"
+            data-open="false"
+            data-anim="faq-row"
+          >
+            <button
+              type="button"
+              class="faq-trigger w-full py-5 sm:py-7 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+              aria-expanded="false"
+              aria-controls="faq-panel-3"
+            >
+              <span class="font-display text-lg sm:text-xl font-bold text-[#101010] group-hover:text-[#1647FF] transition-colors">
+                Can you redesign or modernize an existing website or web application?
+              </span>
+              <span class="w-10 h-10 rounded-full bg-[#EAF1FF] text-[#1647FF] flex items-center justify-center shrink-0">
+                <svg
+                  class="faq-chevron w-5 h-5 transition-transform duration-200"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </span>
+            </button>
+
+            <div id="faq-panel-3" class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="pb-6 sm:pb-7 pr-0 sm:pr-8 text-base sm:text-lg leading-relaxed text-[#777777]">
+                  Yes. A redesign starts with auditing both your interface and underlying architecture, organizing content cleanly, and rebuilding for modern speed, maintainability, and business credibility.
+                </p>
+              </div>
+            </div>
+          </div>
+        
+          <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+          <div
+            class="faq-item will-change-transform"
+            data-open="false"
+            data-anim="faq-row"
+          >
+            <button
+              type="button"
+              class="faq-trigger w-full py-5 sm:py-7 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+              aria-expanded="false"
+              aria-controls="faq-panel-4"
+            >
+              <span class="font-display text-lg sm:text-xl font-bold text-[#101010] group-hover:text-[#1647FF] transition-colors">
+                What do I need to prepare before starting?
+              </span>
+              <span class="w-10 h-10 rounded-full bg-[#EAF1FF] text-[#1647FF] flex items-center justify-center shrink-0">
+                <svg
+                  class="faq-chevron w-5 h-5 transition-transform duration-200"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </span>
+            </button>
+
+            <div id="faq-panel-4" class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="pb-6 sm:pb-7 pr-0 sm:pr-8 text-base sm:text-lg leading-relaxed text-[#777777]">
+                  A brief overview of your business, the features or pages you need, any existing brand assets (like your logo), and examples of what you want to achieve. If you are still shaping the technical scope, we can plan it together.
+                </p>
+              </div>
+            </div>
+          </div>
+        
+        <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section id="contact" class="bg-white overflow-x-clip">
+  <div
+    data-anim="contact-stage"
+    class="py-16 sm:py-24 lg:py-32 bg-[#1647FF] text-white will-change-transform"
+  >
+    <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-14 items-start">
+        <!-- Left: Direct Contact CTA -->
+        <div class="lg:col-span-5" data-anim="contact-left">
+          <p data-anim="contact-eyebrow" class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#EAF1FF] mb-3.5 sm:mb-4">
+            08 — Contact
+          </p>
+          <h2 data-anim="contact-heading" class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.5rem] tracking-[-0.04em] leading-[1.06] sm:leading-[1.05] text-white">
+            Ready to build a sharper website or web app?
+          </h2>
+          <p data-anim="contact-lead" class="mt-4 sm:mt-6 text-base sm:text-xl leading-relaxed text-[#EAF1FF]">
+            Share a few details about your business and what you want to build. You will hear back directly from Djamel.
+          </p>
+
+          <div class="mt-7 sm:mt-10 space-y-4">
+            <!-- WhatsApp Box -->
+            <div data-anim="contact-card" class="group bg-white/10 border border-white/20 rounded-2xl p-5 sm:p-6 will-change-transform">
+              <div class="flex items-center gap-3.5 sm:gap-4">
+                <div
+                  data-anim="contact-icon"
+                  class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 drop-shadow-[0_12px_20px_rgba(0,0,0,0.2)] will-change-transform"
+                >
+                  <img
+                    src="./assets/icons-3d/contact-whatsapp.png"
+                    alt=""
+                    aria-hidden="true"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    class="icon-3d-img"
+                  />
+                </div>
+                <div class="min-w-0 flex-1">
+                  <span class="block text-xs font-bold uppercase tracking-wider text-[#EAF1FF]">
+                    WhatsApp
+                  </span>
+                  <p class="mt-1 font-display text-base min-[375px]:text-xl sm:text-2xl font-bold text-white">
+                    +213 542 92 84 82
+                  </p>
+                </div>
+              </div>
+              <a
+                href="https://wa.me/213542928482"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-anim="contact-cta"
+                class="mt-4 inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-3 rounded-xl bg-white text-[#1647FF] hover:bg-[#EAF1FF] text-sm sm:text-base font-semibold transition-colors"
+              >
+                <span>Message on WhatsApp</span>
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Email Box -->
+            <div data-anim="contact-card" class="group bg-white/10 border border-white/20 rounded-2xl p-5 sm:p-6 will-change-transform">
+              <div class="flex items-center gap-3.5 sm:gap-4">
+                <div
+                  data-anim="contact-icon"
+                  class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 drop-shadow-[0_12px_20px_rgba(0,0,0,0.2)] will-change-transform"
+                >
+                  <img
+                    src="./assets/icons-3d/contact-email.png"
+                    alt=""
+                    aria-hidden="true"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    class="icon-3d-img"
+                  />
+                </div>
+                <div class="min-w-0 flex-1">
+                  <span class="block text-xs font-bold uppercase tracking-wider text-[#EAF1FF]">
+                    Direct Email
+                  </span>
+                  <p class="mt-1 font-display text-base min-[375px]:text-lg sm:text-2xl font-bold text-white break-all">
+                    djamel.dev@outlook.com
+                  </p>
+                </div>
+              </div>
+              <div class="mt-4 flex flex-wrap gap-3">
+                <a
+                  href="mailto:djamel.dev@outlook.com"
+                  data-anim="contact-cta"
+                  class="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-3 rounded-xl bg-white text-[#1647FF] hover:bg-[#EAF1FF] text-sm sm:text-base font-semibold transition-colors"
+                >
+                  Send Email
+                </a>
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  data-email="djamel.dev@outlook.com"
+                  data-anim="contact-cta"
+                  class="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-3 rounded-xl border border-white/30 hover:bg-white/15 text-white text-sm sm:text-base font-semibold transition-colors cursor-pointer"
+                >
+                  Copy Email
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Clean White Project Inquiry Form -->
+        <div class="lg:col-span-7">
+          <form
+            id="contact-form"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            data-anim="contact-form-card"
+            class="bg-white text-[#101010] rounded-3xl p-6 sm:p-10 lg:p-12 shadow-[0_24px_60px_rgba(0,0,0,0.16)] space-y-5 sm:space-y-6 will-change-transform"
+          >
+            <input type="hidden" name="access_key" value="88ff8141-7c42-416a-a0ae-24310e4eee41" />
+            <input type="hidden" name="subject" value="New Project Inquiry — Djamel Portfolio" />
+            <input type="hidden" name="from_name" value="Djamel Portfolio" />
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off" />
+            <div data-anim="contact-form-group">
+              <h3 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#101010]">
+                Start a conversation
+              </h3>
+              <p class="mt-2 text-sm sm:text-base text-[#777777]">
+                Select the service you need and tell us briefly about your project.
+              </p>
+            </div>
+
+            <!-- Service Selector -->
+            <div data-anim="contact-form-group">
+              <label for="service-select" class="block text-xs font-bold uppercase tracking-wider text-[#777777] mb-2">
+                Service Needed
+              </label>
+              <select
+                id="service-select"
+                name="service"
+                required
+                class="w-full px-4 sm:px-5 py-3.5 sm:py-4 rounded-xl bg-[#FAFAFA] border border-[#EAEAEA] focus:border-[#1647FF] focus:bg-white outline-none text-base font-medium text-[#101010] transition-colors"
+              >
+                
+                  <option value="Full-Stack Development">Full-Stack Development</option>
+                
+                  <option value="Website Redesign">Website Redesign</option>
+                
+                  <option value="Landing Pages">Landing Pages</option>
+                
+                  <option value="Portfolio Websites">Portfolio Websites</option>
+                
+              </select>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5" data-anim="contact-form-group">
+              <div>
+                <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-[#777777] mb-2">
+                  Your Name
+                </label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  required
+                  autocomplete="name"
+                  placeholder="Your full name"
+                  class="w-full px-4 sm:px-5 py-3.5 sm:py-4 rounded-xl bg-[#FAFAFA] border border-[#EAEAEA] focus:border-[#1647FF] focus:bg-white outline-none text-base text-[#101010] placeholder:text-[#999999] transition-colors"
+                />
+              </div>
+
+              <div>
+                <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-[#777777] mb-2">
+                  Email Address
+                </label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="you@business.com"
+                  class="w-full px-4 sm:px-5 py-3.5 sm:py-4 rounded-xl bg-[#FAFAFA] border border-[#EAEAEA] focus:border-[#1647FF] focus:bg-white outline-none text-base text-[#101010] placeholder:text-[#999999] transition-colors"
+                />
+              </div>
+            </div>
+
+            <div data-anim="contact-form-group">
+              <label for="contact-message" class="block text-xs font-bold uppercase tracking-wider text-[#777777] mb-2">
+                Project Details
+              </label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Tell Djamel about your project, goals, and timeline..."
+                class="w-full px-4 sm:px-5 py-3.5 sm:py-4 rounded-xl bg-[#FAFAFA] border border-[#EAEAEA] focus:border-[#1647FF] focus:bg-white outline-none text-base text-[#101010] placeholder:text-[#999999] resize-y transition-colors"
+              ></textarea>
+            </div>
+
+            <div
+              data-anim="contact-form-group"
+              class="rounded-2xl bg-[#FAFAFA] border border-[#EAEAEA] p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4"
+            >
+              <div>
+                <span class="block text-xs font-bold uppercase tracking-wider text-[#777777]">
+                  Security Check
+                </span>
+                <p class="mt-1 text-sm text-[#777777]">
+                  Verify you&apos;re human before sending.
+                </p>
+              </div>
+
+              <div id="hcaptcha-slot" class="shrink-0 max-w-full overflow-hidden">
+                <div
+                  class="h-captcha origin-left max-[374px]:scale-[0.84]"
+                  data-captcha="true"
+                  data-theme="light"
+                ></div>
+                <div
+                  id="hcaptcha-localhost-note"
+                  class="hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-[#EAF1FF] text-[#1647FF] text-xs sm:text-sm font-semibold"
+                >
+                  <span class="w-2 h-2 rounded-full bg-[#1647FF] shrink-0"></span>
+                  <span>hCaptcha activates on your live GitHub Pages domain</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-1 sm:pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-anim="contact-form-group">
+              <button
+                type="submit"
+                id="contact-submit-btn"
+                class="inline-flex items-center justify-center gap-3 min-h-[48px] w-full sm:w-auto px-7 sm:px-9 py-3.5 sm:py-4.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] disabled:opacity-60 disabled:cursor-not-allowed text-white text-base sm:text-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
+              >
+                <span id="contact-submit-label">Send Project Inquiry</span>
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6"/>
+                </svg>
+              </button>
+
+              <p id="form-status" class="text-sm font-medium text-[#777777]" role="status" aria-live="polite">
+                Protected by hCaptcha. Sent directly to Djamel.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer data-anim="footer" class="relative bg-[#101010] text-white pt-14 pb-10 sm:pt-20 sm:pb-14 overflow-x-clip">
+  <!-- Crisp top architectural divider transitioning from blue Contact to obsidian Footer -->
+  <div
+    data-anim="footer-top-rule"
+    class="absolute top-0 inset-x-0 h-[2px] bg-[#1647FF] origin-left will-change-transform"
+    aria-hidden="true"
+  ></div>
+
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-10 pb-10 sm:pb-14">
+      <!-- Brand -->
+      <div class="lg:col-span-4" data-anim="footer-brand">
+        <div class="overflow-hidden">
+          <a
+            href="#top"
+            data-anim="footer-logo"
+            aria-label="Djamel Eddine Home"
+            class="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.04em] inline-flex items-center min-h-[44px] lg:min-h-0 will-change-transform"
+          >
+            <span class="inline-flex items-baseline gap-1">
+              <span>DJAMEL</span><span class="inline-block w-2 h-2 rounded-full bg-[#1647FF]" aria-hidden="true"></span>
+            </span>
+          </a>
+        </div>
+        <p data-anim="footer-tagline" class="mt-3 sm:mt-4 text-base text-[#A0A0A0] max-w-sm leading-relaxed">
+          Full-Stack Developer.<br />
+          Algeria · Working Worldwide.
+        </p>
+      </div>
+
+      <!-- Navigation -->
+      <div class="lg:col-span-3 flex flex-col gap-0 lg:gap-2.5" data-anim="footer-nav-col">
+        <span data-anim="footer-col-label" class="text-xs font-bold uppercase tracking-wider text-[#777777] mb-1.5 lg:mb-1">
+          Navigation
+        </span>
+        
+          <a
+            href="#about"
+            data-anim="footer-nav-link"
+            class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+          >
+            About
+          </a>
+        
+          <a
+            href="#services"
+            data-anim="footer-nav-link"
+            class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+          >
+            Services
+          </a>
+        
+          <a
+            href="#projects"
+            data-anim="footer-nav-link"
+            class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+          >
+            Projects
+          </a>
+        
+          <a
+            href="#process"
+            data-anim="footer-nav-link"
+            class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+          >
+            Process
+          </a>
+        
+          <a
+            href="#faq"
+            data-anim="footer-nav-link"
+            class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+          >
+            FAQ
+          </a>
+        
+          <a
+            href="#contact"
+            data-anim="footer-nav-link"
+            class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+          >
+            Contact
+          </a>
+        
+      </div>
+
+      <!-- Direct Contact -->
+      <div class="lg:col-span-3 flex flex-col gap-0 lg:gap-2.5" data-anim="footer-contact-col">
+        <span data-anim="footer-col-label" class="text-xs font-bold uppercase tracking-wider text-[#777777] mb-1.5 lg:mb-1">
+          Contact
+        </span>
+        <a
+          href="mailto:djamel.dev@outlook.com"
+          data-anim="footer-contact-link"
+          class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max max-w-full break-all"
+        >
+          djamel.dev@outlook.com
+        </a>
+        <a
+          href="https://wa.me/213542928482"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-anim="footer-contact-link"
+          class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+        >
+          +213 542 92 84 82
+        </a>
+        
+          <a
+            href="https://instagram.com/dj4mel.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-anim="footer-contact-link"
+            class="inline-flex items-center min-h-[44px] lg:min-h-0 lg:py-1 text-sm sm:text-base text-[#D4D4D4] hover:text-white transition-colors w-max"
+          >
+            Instagram (@dj4mel.dev)
+          </a>
+        
+      </div>
+
+      <!-- Back to Top -->
+      <div class="lg:col-span-2 flex lg:justify-end items-start">
+        <a
+          href="#top"
+          data-anim="footer-top-btn"
+          class="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-3 rounded-xl border border-white/15 hover:border-[#1647FF] hover:bg-[#1647FF] text-sm font-semibold text-white transition-colors will-change-transform"
+        >
+          <span>Back to Top</span>
+          <svg
+            data-anim="footer-top-arrow"
+            class="w-4 h-4 will-change-transform"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 19V5m-7 7 7-7 7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div
+      data-anim="footer-bottom-rule"
+      class="h-px w-full bg-white/10 origin-left will-change-transform"
+      aria-hidden="true"
+    ></div>
+
+    <div
+      data-anim="footer-meta"
+      class="pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs sm:text-sm text-[#777777]"
+    >
+      <span>&copy; 2026 Djamel Eddine. All rights reserved.</span>
+      <span>Full-Stack Development</span>
+    </div>
+  </div>
+</footer>
+
+
+    <script>
+      (function () {
+        var host = window.location.hostname;
+        var isLocal = host === 'localhost' || host === '127.0.0.1' || window.location.protocol === 'file:';
+        if (!isLocal) {
+          var s = document.createElement('script');
+          s.src = 'https://web3forms.com/client/script.js';
+          s.async = true;
+          s.defer = true;
+          document.body.appendChild(s);
+        }
+      })();
+    </script>
+    <script src="./js/main.js" defer></script>
+    <script type="module" src="./js/animations/index.js"></script>
+  </body>
+</html>

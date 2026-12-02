@@ -1,0 +1,135 @@
+<section id="top" data-anim="hero-section" class="relative bg-white pt-8 sm:pt-12 lg:pt-10 xl:pt-12 2xl:pt-16 pb-0 overflow-hidden">
+  <!-- Subtle architectural background grid layer (GPU parallax only) -->
+  <div
+    data-anim="hero-bg-grid"
+    aria-hidden="true"
+    class="pointer-events-none absolute inset-x-0 top-0 h-[480px] sm:h-[620px] z-0 will-change-transform"
+    style="
+      background-image:
+        linear-gradient(to right, rgba(22, 71, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 71, 255, 0.045) 1px, transparent 1px);
+      background-size: 64px 64px;
+      -webkit-mask-image: radial-gradient(ellipse 78% 72% at 50% 24%, #000 35%, transparent 100%);
+      mask-image: radial-gradient(ellipse 78% 72% at 50% 24%, #000 35%, transparent 100%);
+    "
+  ></div>
+
+  <div class="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 text-center">
+    <!-- Minimal status pill -->
+    <div
+      data-anim="hero-eyebrow"
+      class="inline-flex items-center gap-2 sm:gap-2.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#EAF1FF] text-[#1647FF] text-[11px] min-[375px]:text-xs sm:text-sm font-semibold tracking-wide mb-5 sm:mb-6 lg:mb-5 xl:mb-6 max-w-full will-change-transform"
+    >
+      <span data-anim="hero-eyebrow-dot" class="w-2 h-2 rounded-full bg-[#1647FF] shrink-0"></span>
+      <span><%= site.hero.eyebrow %></span>
+    </div>
+
+    <!-- Main Bold Blue Headline with "MORE" inside Blue Selection Box -->
+    <h1
+      data-anim="hero-headline"
+      class="font-display font-extrabold tracking-[-0.045em] leading-[1.04] text-[2.25rem] min-[375px]:text-[2.7rem] sm:text-[4rem] md:text-[4.75rem] lg:text-[5rem] xl:text-[5.5rem] 2xl:text-[6.5rem] text-[#1647FF] max-w-5xl mx-auto"
+    >
+      <span
+        class="selection-box selection-box--layered"
+        data-anim="selection-box"
+      >
+        <span
+          data-anim="selection-fill"
+          class="selection-box-fill"
+          aria-hidden="true"
+        ></span>
+        <span
+          data-anim="selection-frame"
+          class="selection-box-border"
+          aria-hidden="true"
+        ></span>
+        <span class="selection-handle selection-handle-tl" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-handle selection-handle-tr" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-handle selection-handle-bl" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-handle selection-handle-br" data-anim="selection-handle" aria-hidden="true"></span>
+        <span class="selection-box-text inline-block" data-anim="hero-headline-part"><%= site.hero.headlineSelected %></span>
+      </span>
+      <span class="inline-block" data-anim="hero-headline-part"><%= site.hero.headlineRest %></span>
+    </h1>
+
+    <!-- Subtitle -->
+    <p
+      data-anim="hero-subtitle"
+      class="mt-5 sm:mt-6 lg:mt-5 xl:mt-6 text-base sm:text-lg lg:text-xl leading-relaxed text-[#777777] max-w-2xl mx-auto will-change-transform"
+    >
+      <%= site.hero.subtitle %>
+    </p>
+
+    <!-- Big Crisp CTA Buttons -->
+    <div
+      data-anim="hero-cta-group"
+      class="mt-7 sm:mt-8 lg:mt-7 xl:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4"
+    >
+      <a
+        href="<%= site.hero.primaryCta.href %>"
+        data-anim="hero-cta"
+        class="inline-flex items-center justify-center gap-3 min-h-[48px] px-7 sm:px-9 py-3.5 sm:py-4 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] hover:shadow-[0_12px_28px_rgba(22,71,255,0.22)] text-white text-base sm:text-lg font-semibold transition-[background-color,color,border-color,box-shadow] duration-200 will-change-transform"
+      >
+        <span><%= site.hero.primaryCta.label %></span>
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14m-6-6 6 6-6 6"/>
+        </svg>
+      </a>
+      <a
+        href="<%= site.hero.secondaryCta.href %>"
+        data-anim="hero-cta"
+        class="inline-flex items-center justify-center gap-3 min-h-[48px] px-7 sm:px-9 py-3.5 sm:py-4 rounded-xl bg-white hover:bg-[#EAF1FF] text-[#101010] hover:text-[#1647FF] border border-[#EAEAEA] hover:border-[#1647FF]/30 text-base sm:text-lg font-semibold transition-[background-color,color,border-color,box-shadow] duration-200 will-change-transform"
+      >
+        <span><%= site.hero.secondaryCta.label %></span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Premium MacBook Pro Mockup resting on Subtle Blue Textured Surface -->
+  <div class="hero-surface-stage relative z-10 mt-8 sm:mt-10 lg:mt-8 xl:mt-10 2xl:mt-14" data-anim="hero-stage">
+    <div
+      data-anim="hero-laptop-perspective"
+      class="anim-perspective max-w-[1200px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10 will-change-transform"
+    >
+      <div
+        data-anim="hero-laptop-card"
+        class="rounded-t-2xl sm:rounded-t-3xl overflow-hidden border border-[#EAEAEA] border-b-0 bg-white shadow-[0_28px_70px_rgba(16,16,16,0.12)] origin-bottom will-change-transform"
+      >
+        <img
+          src="<%= site.hero.laptopImage %>"
+          alt="<%= site.hero.laptopAlt %>"
+          width="1536"
+          height="1024"
+          fetchpriority="high"
+          data-anim="hero-laptop-img"
+          class="w-full h-auto block object-cover will-change-transform"
+        />
+      </div>
+    </div>
+
+    <!-- Subtle blue textured base bar beneath the laptop -->
+    <div
+      data-anim="hero-base-bar"
+      class="hero-blue-texture relative z-20 overflow-hidden border-t border-[#1647FF]/20 py-4 sm:py-5"
+    >
+      <div
+        data-anim="hero-base-texture-drift"
+        aria-hidden="true"
+        class="pointer-events-none absolute -inset-x-12 inset-y-0 opacity-25 will-change-transform"
+        style="
+          background-image:
+            linear-gradient(90deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px),
+            linear-gradient(0deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+          background-size: 48px 48px;
+        "
+      ></div>
+      <div class="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-3 text-[11px] sm:text-xs md:text-sm font-semibold tracking-wider text-white/95 uppercase text-center">
+        <span data-anim="hero-base-item">Full-Stack Architecture</span>
+        <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-white/50" aria-hidden="true"></span>
+        <span data-anim="hero-base-item">Responsive Frontend</span>
+        <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-white/50" aria-hidden="true"></span>
+        <span data-anim="hero-base-item">Scalable Backend Systems</span>
+      </div>
+    </div>
+  </div>
+</section>

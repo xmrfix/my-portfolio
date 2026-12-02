@@ -1,0 +1,88 @@
+<section id="why" class="py-16 sm:py-24 lg:py-32 bg-[#FAFAFA] border-b border-[#EAEAEA] overflow-x-clip">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="max-w-3xl mb-8 sm:mb-12" data-anim="why-header">
+      <div class="flex items-center gap-4 mb-3.5 sm:mb-4">
+        <p data-anim="why-eyebrow" class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF]">
+          04 — Why Djamel
+        </p>
+        <span data-anim="why-rule" class="block h-px w-12 sm:w-16 bg-[#1647FF]/40 origin-left" aria-hidden="true"></span>
+      </div>
+      <h2 data-anim="why-heading" class="font-display font-extrabold text-[2rem] sm:text-5xl lg:text-[3.25rem] tracking-[-0.035em] leading-[1.08] text-[#101010]">
+        Dependable craft, without agency overhead.
+      </h2>
+    </div>
+
+    <!-- Editorial Typography Manifesto (progressive scroll-scrubbed reveal) -->
+    <div
+      data-anim="why-manifesto-wrap"
+      class="relative border-t border-b border-[#EAEAEA] py-8 sm:py-12 lg:py-16 mb-10 sm:mb-14 lg:mb-16"
+    >
+      <p
+        data-anim="why-manifesto"
+        class="font-display font-bold text-[1.45rem] sm:text-4xl lg:text-[2.75rem] tracking-[-0.03em] leading-[1.28] sm:leading-[1.22] text-[#101010] max-w-5xl"
+      >
+        Every project is engineered with
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">dependable craft</span>
+        and
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">direct communication</span>
+        — uniting
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">clean full-stack code</span>,
+        responsive UI, and
+        <span data-anim="why-key-phrase" class="text-[#1647FF]">business clarity</span>
+        so your product performs reliably from frontend to backend.
+      </p>
+      <span
+        data-anim="why-manifesto-progress"
+        class="pointer-events-none absolute left-0 bottom-[-1px] h-[2px] w-full bg-[#1647FF] origin-left will-change-transform"
+        aria-hidden="true"
+      ></span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8" data-anim="why-cards">
+      <% site.whyDjamel.forEach((item, index) => { %>
+        <article
+          data-anim="why-card"
+          data-card-index="<%= index %>"
+          class="bg-white border border-[#EAEAEA] hover:border-[#1647FF]/40 rounded-2xl p-6 sm:p-8 lg:p-10 transition-colors will-change-transform"
+        >
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5 sm:gap-4">
+              <div
+                data-anim="why-icon"
+                class="icon-3d-stage w-14 h-14 sm:w-16 sm:h-16 will-change-transform"
+              >
+                <img
+                  src="<%= item.icon3d %>"
+                  alt=""
+                  aria-hidden="true"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                  decoding="async"
+                  class="icon-3d-img"
+                />
+              </div>
+              <span
+                data-anim="why-badge"
+                class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#EAF1FF] text-[#1647FF] font-display text-sm font-extrabold will-change-transform"
+              >
+                <%= item.number %>
+              </span>
+            </div>
+            <span
+              data-anim="why-card-accent"
+              class="block h-[2px] w-8 bg-[#1647FF]/25 origin-right"
+              aria-hidden="true"
+            ></span>
+          </div>
+          <h3 class="mt-5 sm:mt-6 font-display text-xl sm:text-2xl font-bold tracking-tight text-[#101010]">
+            <%= item.title %>
+          </h3>
+          <p class="mt-2.5 sm:mt-3 text-base sm:text-lg leading-relaxed text-[#777777]">
+            <%= item.description %>
+          </p>
+        </article>
+      <% }) %>
+    </div>
+  </div>
+</section>

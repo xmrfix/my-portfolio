@@ -1,0 +1,62 @@
+<section id="faq" class="py-16 sm:py-24 lg:py-32 bg-white border-b border-[#EAEAEA]">
+  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-start">
+      <div class="lg:col-span-4 lg:sticky lg:top-40" data-anim="faq-header">
+        <p data-anim="faq-eyebrow" class="text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#1647FF] mb-3.5 sm:mb-4">
+          07 — FAQ
+        </p>
+        <h2 data-anim="faq-heading" class="font-display font-extrabold text-[2rem] sm:text-5xl tracking-[-0.035em] leading-[1.08] text-[#101010]">
+          Common questions.
+        </h2>
+        <p data-anim="faq-sub" class="mt-4 sm:mt-5 text-base sm:text-lg text-[#777777] leading-relaxed">
+          Straightforward answers about building your website or full-stack application with Djamel.
+        </p>
+      </div>
+
+      <div class="lg:col-span-8" data-anim="faq-list">
+        <% site.faq.forEach((item, index) => { %>
+          <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+          <div
+            class="faq-item will-change-transform"
+            data-open="<%= index === 0 ? 'true' : 'false' %>"
+            data-anim="faq-row"
+          >
+            <button
+              type="button"
+              class="faq-trigger w-full py-5 sm:py-7 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+              aria-expanded="<%= index === 0 ? 'true' : 'false' %>"
+              aria-controls="faq-panel-<%= index %>"
+            >
+              <span class="font-display text-lg sm:text-xl font-bold text-[#101010] group-hover:text-[#1647FF] transition-colors">
+                <%= item.question %>
+              </span>
+              <span class="w-10 h-10 rounded-full bg-[#EAF1FF] text-[#1647FF] flex items-center justify-center shrink-0">
+                <svg
+                  class="faq-chevron w-5 h-5 transition-transform duration-200"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </span>
+            </button>
+
+            <div id="faq-panel-<%= index %>" class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="pb-6 sm:pb-7 pr-0 sm:pr-8 text-base sm:text-lg leading-relaxed text-[#777777]">
+                  <%= item.answer %>
+                </p>
+              </div>
+            </div>
+          </div>
+        <% }) %>
+        <div data-anim="faq-rule" class="h-px w-full bg-[#EAEAEA] origin-left will-change-transform" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
