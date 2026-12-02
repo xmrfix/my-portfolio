@@ -249,4 +249,105 @@
       }
     })
   }
+
+  // 8. 16:9 Full-Screen Project Big Mode Modal
+  const fsModal = document.getElementById('project-fullscreen-modal')
+  const projectCards = Array.from(document.querySelectorAll('[data-anim="project-card"]'))
+  if (fsModal && projectCards.length > 0) {
+    const fsCounter = document.getElementById('fs-project-counter')
+    const fsTitle = document.getElementById('fs-project-title')
+    const fsCategory = document.getElementById('fs-project-category')
+    const fsImage = document.getElementById('fs-project-image')
+    const fsDesc = document.getElementById('fs-project-desc')
+    const fsTech = document.getElementById('fs-project-tech')
+    const fsLive = document.getElementById('fs-project-live')
+    const fsClose = document.getElementById('fs-close-btn')
+    const fsPrevBtns = [
+      document.getElementById('fs-prev-btn'),
+      document.getElementById('fs-prev-mobile'),
+    ].filter(Boolean)
+    const fsNextBtns = [
+      document.getElementById('fs-next-btn'),
+      document.getElementById('fs-next-mobile'),
+    ].filter(Boolean)
+
+    let activeFsIndex = 0
+
+    const renderFsProject = (idx) => {
+      const total = projectCards.length
+      activeFsIndex = ((idx % total) + total) % total
+      const card = projectCards[activeFsIndex]
+      if (!card) return
+
+      const name = card.dataset.projectName || ''
+      const category = card.dataset.projectCategory || ''
+      const image = card.dataset.projectImage || ''
+      const desc = card.dataset.projectDescription || ''
+      const tech = card.dataset.projectTech || ''
+      const url = card.dataset.projectUrl || ''
+
+      if (fsCounter) {
+        fsCounter.textContent = `${String(activeFsIndex + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`
+      }
+      if (fsTitle) fsTitle.textContent = name
+      if (fsCategory) fsCategory.textContent = category
+      if (fsImage) {
+        fsImage.src = image
+        fsImage.alt = `${name} 16:9 preview`
+      }
+      if (fsDesc) fsDesc.textContent = desc
+      if (fsTech) fsTech.textContent = tech
+      if (fsLive) {
+        if (url) {
+          fsLive.href = url
+          fsLive.classList.remove('hidden')
+          fsLive.classList.add('inline-flex')
+        } else {
+          fsLive.href = '#'
+          fsLive.classList.add('hidden')
+          fsLive.classList.remove('inline-flex')
+        }
+      }
+    }
+
+    const openFsModal = (idx) => {
+      renderFsProject(idx)
+      fsModal.classList.remove('hidden')
+      document.body.style.overflow = 'hidden'
+      if (window.djamelLenis && typeof window.djamelLenis.stop === 'function') {
+        window.djamelLenis.stop()
+      }
+      if (fsClose) fsClose.focus()
+    }
+
+    const closeFsModal = () => {
+      fsModal.classList.add('hidden')
+      document.body.style.overflow = ''
+      if (window.djamelLenis && typeof window.djamelLenis.start === 'function') {
+        window.djamelLenis.start()
+      }
+    }
+
+    document.querySelectorAll('[data-project-fullscreen]').forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const idx = Number(trigger.getAttribute('data-project-fullscreen') || 0)
+        openFsModal(idx)
+      })
+    })
+
+    if (fsClose) fsClose.addEventListener('click', closeFsModal)
+    fsPrevBtns.forEach((btn) => btn.addEventListener('click', () => renderFsProject(activeFsIndex - 1)))
+    fsNextBtns.forEach((btn) => btn.addEventListener('click', () => renderFsProject(activeFsIndex + 1)))
+
+    fsModal.addEventListener('click', (e) => {
+      if (e.target === fsModal) closeFsModal()
+    })
+
+    window.addEventListener('keydown', (e) => {
+      if (fsModal.classList.contains('hidden')) return
+      if (e.key === 'Escape') closeFsModal()
+      if (e.key === 'ArrowLeft') renderFsProject(activeFsIndex - 1)
+      if (e.key === 'ArrowRight') renderFsProject(activeFsIndex + 1)
+    })
+  }
 })()

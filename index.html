@@ -970,15 +970,15 @@
   </div>
 </section>
 
-      <section id="projects" class="py-16 sm:py-24 lg:py-32 bg-white border-b border-[#EAEAEA]">
-  <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
+      <section id="projects" class="py-16 sm:py-24 lg:py-28 bg-white border-b border-[#EAEAEA]">
+  <div class="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
     <!-- Section Header -->
     <div
-      class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 mb-9 sm:mb-12 lg:mb-10"
+      class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 mb-8 sm:mb-10"
       data-anim="projects-header"
     >
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-3 mb-3.5 sm:mb-4" data-anim="projects-eyebrow-wrap">
+        <div class="inline-flex items-center gap-3 mb-3 sm:mb-4" data-anim="projects-eyebrow-wrap">
           <span
             class="block h-[2px] w-8 bg-[#1647FF] origin-left will-change-transform"
             data-anim="projects-rule"
@@ -1002,19 +1002,18 @@
         class="text-sm sm:text-base text-[#777777] max-w-md lg:text-right"
         data-anim="projects-subcopy"
       >
-        Real websites, storefronts, portfolios, and full-stack web applications engineered end-to-end.
+        Hover any project for details or open <span class="font-semibold text-[#101010]">16:9 Full-Screen Mode</span> to inspect the build up close.
       </p>
     </div>
 
     <!-- Pinned Showcase Stage on Desktop (>= 1024px animated when viewport height fits); vertical stack on Mobile / Reduced Motion -->
     <div data-anim="projects-stage">
-      <!-- Intuitive Desktop Horizontal Navigation Console (activated via JS in desktop pinned mode) -->
+      <!-- Intuitive Desktop Horizontal Navigation Console -->
       <div
-        class="hidden items-center justify-between gap-4 lg:gap-6 pb-3.5 mb-4 border-b border-[#EAEAEA]"
+        class="hidden items-center justify-between gap-4 lg:gap-6 pb-3 mb-4 border-b border-[#EAEAEA]"
         data-anim="projects-nav-bar"
         aria-label="Project showcase navigation"
       >
-        <!-- Active Project Counter & Title -->
         <div class="flex items-center gap-3.5 shrink-0">
           <div class="font-display text-sm font-extrabold tracking-wider text-[#101010] tabular-nums whitespace-nowrap">
             <span class="text-[#1647FF]" data-anim="projects-counter-current">01</span>
@@ -1023,19 +1022,15 @@
           </div>
           <span class="hidden xl:inline-block h-4 w-px bg-[#EAEAEA]" aria-hidden="true"></span>
           <span
-            class="hidden xl:inline-block text-xs font-semibold uppercase tracking-[0.12em] text-[#777777] truncate max-w-[230px]"
+            class="hidden xl:inline-block text-xs font-semibold uppercase tracking-[0.12em] text-[#777777] truncate max-w-[260px]"
             data-anim="projects-active-label"
           >
             Editor Portfolio
           </span>
         </div>
 
-        <!-- Scrubbed Horizontal Progress Indicator -->
         <div class="flex-1 min-w-[100px] max-w-sm flex items-center">
-          <div
-            class="relative h-[3px] w-full rounded-full bg-[#EAEAEA] overflow-hidden"
-            aria-hidden="true"
-          >
+          <div class="relative h-[3px] w-full rounded-full bg-[#EAEAEA] overflow-hidden" aria-hidden="true">
             <div
               class="absolute inset-0 bg-[#1647FF] origin-left will-change-transform"
               data-anim="projects-progress-fill"
@@ -1044,7 +1039,6 @@
           </div>
         </div>
 
-        <!-- Clickable Project Index Buttons (01..0N) -->
         <div class="flex items-center flex-nowrap gap-1.5 sm:gap-2 shrink-0" role="group" aria-label="Jump to project">
           
             <button
@@ -1112,7 +1106,6 @@
 
       <!-- Showcase Viewport Mask -->
       <div class="relative" data-anim="projects-viewport">
-        <!-- Project Cards Track (vertical flex stack by default; horizontal row via GSAP on desktop pinned mode) -->
         <div
           class="flex flex-col gap-6 sm:gap-8 lg:gap-10 will-change-transform"
           data-anim="projects-track"
@@ -1124,146 +1117,251 @@
               data-project-index="0"
               data-project-name="Editor Portfolio"
               data-project-category="Portfolio Websites"
-              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+              data-project-industry="Video Editing &amp; Motion Design"
+              data-project-description="Custom portfolio for creative video editor and motion designer Iyad Rebhi, built with curated reel sections, light/dark theme controls, and direct booking links."
+              data-project-image="/assets/projects/editor-portfolio.jpg"
+              data-project-domain="iyadrebhi.com"
+              data-project-url="https://iyadrebhi.com/"
+              data-project-access="Private / Internal Web App"
+              data-project-tech="HTML5 • CSS3 • JavaScript • Responsive UI • Lucide Icons"
+              class="group w-full"
             >
-              <!-- Browser / Laptop Screenshot Frame -->
-              <div class="lg:col-span-6 xl:col-span-7">
-                <div
-                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
-                  data-anim="project-frame"
-                >
-                  <!-- Browser Top Bar -->
-                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
-                    <div class="flex items-center gap-1.5 shrink-0">
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                    </div>
-                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
-                      iyadrebhi.com
-                    </span>
-                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
-                      01
-                    </span>
+              <!-- Big 16:9 Browser Frame -->
+              <div
+                class="project-clip-frame w-full mx-auto lg:max-w-[min(100%,calc((100vh-255px)*16/9))] rounded-2xl sm:rounded-3xl border border-[#EAEAEA] bg-[#0E1117] overflow-hidden shadow-[0_20px_55px_rgba(16,16,16,0.10)] group-hover:border-[#1647FF]/50 transition-colors duration-300 will-change-transform"
+                data-anim="project-frame"
+              >
+                <!-- Slim Browser Bar -->
+                <div class="h-8 sm:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-5 flex items-center justify-between gap-3 relative z-20">
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
                   </div>
-
-                  <!-- Project Screenshot -->
-                  
-                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
-                      <img
-                        src="./assets/projects/editor-portfolio.jpg"
-                        alt="Editor Portfolio website preview"
-                        loading="eager"
-                        decoding="async"
-                        class="w-full h-full object-cover object-top will-change-transform"
-                        data-anim="project-media"
-                      />
-                    </div>
-                  
-                </div>
-              </div>
-
-              <!-- Project Metadata -->
-              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
-                <div>
-                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                      Portfolio Websites
-                    </span>
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
-                      Video Editing &amp; Motion Design
-                    </span>
-                  </div>
-
-                  <h3
-                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
-                    data-anim="project-title"
+                  <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                    iyadrebhi.com
+                  </span>
+                  <button
+                    type="button"
+                    data-project-fullscreen="0"
+                    aria-label="Open Editor Portfolio in 16:9 full screen"
+                    class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1647FF] hover:text-[#0E37D6] shrink-0 cursor-pointer py-1 px-2 rounded-md hover:bg-[#EAF1FF] transition-colors"
                   >
-                    Editor Portfolio
-                  </h3>
-
-                  
-                    <p
-                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
-                      data-anim="project-desc"
-                    >
-                      Custom portfolio for creative video editor and motion designer Iyad Rebhi, built with curated reel sections, light/dark theme controls, and direct booking links.
-                    </p>
-                  
-
-                  <!-- Technologies -->
-                  <div class="mt-4" data-anim="project-tech-block">
-                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
-                      Technologies
-                    </span>
-                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          HTML5
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          CSS3
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          JavaScript
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Responsive UI
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Lucide Icons
-                        </span>
-                      
-                    </div>
-                  </div>
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                    </svg>
+                    <span class="hidden sm:inline">16:9 Full</span>
+                  </button>
                 </div>
 
-                <!-- Live Link or Internal App Action -->
-                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                <!-- Big 16:9 Image + Hover Details Overlay -->
+                <div class="relative aspect-video w-full overflow-hidden bg-[#0E1117]">
                   
-                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
-                      <a
-                        href="https://iyadrebhi.com/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                    <img
+                      src="./assets/projects/editor-portfolio.jpg"
+                      alt="Editor Portfolio website preview"
+                      loading="eager"
+                      decoding="async"
+                      class="w-full h-full object-cover object-top will-change-transform transition-transform duration-500 ease-out lg:group-hover:scale-[1.03]"
+                      data-anim="project-media"
+                    />
+                  
+
+                  <!-- Clickable Image Trigger for 16:9 Full Screen (underneath hover actions) -->
+                  <button
+                    type="button"
+                    data-project-fullscreen="0"
+                    aria-label="Expand Editor Portfolio in 16:9 full-screen mode"
+                    class="absolute inset-0 z-10 w-full h-full cursor-zoom-in focus:outline-none"
+                  ></button>
+
+                  <!-- Resting Minimal Caption Bar (Desktop fades out on hover) -->
+                  <div
+                    class="pointer-events-none absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 sm:p-6 lg:p-8 flex items-end justify-between gap-4 transition-opacity duration-300 lg:group-hover:opacity-0 lg:group-focus-within:opacity-0"
+                  >
+                    <div class="min-w-0">
+                      <span class="inline-block px-2.5 py-1 rounded-md bg-[#1647FF] text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
+                        01 · Portfolio Websites
+                      </span>
+                      <h3 class="font-display text-lg sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white truncate">
+                        Editor Portfolio
+                      </h3>
+                    </div>
+                    <span class="hidden lg:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/15 backdrop-blur-sm border border-white/25 text-xs font-semibold text-white shrink-0">
+                      Hover for details · Click for 16:9
+                    </span>
+                  </div>
+
+                  <!-- Desktop Hover Detailed Overlay -->
+                  <div
+                    class="hidden lg:flex flex-col justify-between absolute inset-0 z-20 bg-[#0B0E17]/88 backdrop-blur-md p-7 xl:p-10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:pointer-events-auto transition-all duration-300"
+                    data-anim="project-hover-details"
+                  >
+                    <div class="flex items-start justify-between gap-6">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-[#1647FF] text-white text-xs font-bold uppercase tracking-wider">
+                          01 · Portfolio Websites
+                        </span>
+                        <span class="px-3 py-1 rounded-lg bg-white/10 border border-white/15 text-white/90 text-xs font-semibold">
+                          Video Editing &amp; Motion Design
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        data-project-fullscreen="0"
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold transition-colors cursor-pointer shrink-0"
                       >
-                        <span>Visit Live Project</span>
-                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M7 17 17 7M7 7h10v10"/>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
                         </svg>
-                      </a>
+                        <span>16:9 Full Screen</span>
+                      </button>
+                    </div>
+
+                    <div class="max-w-2xl my-auto">
+                      <h3 class="font-display text-3xl xl:text-4xl font-extrabold tracking-tight text-white">
+                        Editor Portfolio
+                      </h3>
+                      
+                        <p class="mt-3 text-base xl:text-lg leading-relaxed text-white/80">
+                          Custom portfolio for creative video editor and motion designer Iyad Rebhi, built with curated reel sections, light/dark theme controls, and direct booking links.
+                        </p>
+                      
+                      <div class="mt-5 flex flex-wrap gap-2">
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            HTML5
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            CSS3
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            JavaScript
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Responsive UI
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Lucide Icons
+                          </span>
+                        
+                      </div>
+                    </div>
+
+                    <div class="pt-5 border-t border-white/15 flex items-center justify-between gap-4">
+                      
+                        <a
+                          href="https://iyadrebhi.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                        >
+                          <span>Visit Live Project</span>
+                          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 17 17 7M7 7h10v10"/>
+                          </svg>
+                        </a>
+                      
+
                       <a
                         href="#contact"
                         data-select-service="Portfolio Websites"
-                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                        class="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#84A3FF] transition-colors"
                       >
-                        <span>Request similar</span>
-                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <span>Request similar build</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                           <path d="M7 17 17 7M7 7h10v10"/>
                         </svg>
                       </a>
                     </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mobile / Tablet Details Panel (always accessible on touchscreens) -->
+              <div class="lg:hidden mt-4 bg-white border border-[#EAEAEA] rounded-2xl p-5 sm:p-6" data-anim="project-meta">
+                <div class="flex flex-wrap items-center gap-2 mb-3" data-anim="project-badges">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-xs font-bold uppercase tracking-wider">
+                    Portfolio Websites
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-xs font-semibold">
+                    Video Editing &amp; Motion Design
+                  </span>
+                </div>
+
+                <h3 class="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#101010]" data-anim="project-title">
+                  Editor Portfolio
+                </h3>
+
+                
+                  <p class="mt-2 text-sm sm:text-base leading-relaxed text-[#777777]" data-anim="project-desc">
+                    Custom portfolio for creative video editor and motion designer Iyad Rebhi, built with curated reel sections, light/dark theme controls, and direct booking links.
+                  </p>
+                
+
+                <div class="mt-4 flex flex-wrap gap-1.5" data-anim="project-tech-block">
                   
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      HTML5
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      CSS3
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      JavaScript
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Responsive UI
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Lucide Icons
+                    </span>
+                  
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5" data-anim="project-cta">
+                  
+                    <a
+                      href="https://iyadrebhi.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                    >
+                      <span>Visit Live Project</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3">
+                    <button
+                      type="button"
+                      data-project-fullscreen="0"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-[#EAF1FF] text-[#1647FF] text-sm font-semibold cursor-pointer"
+                    >
+                      <span>16:9 Full</span>
+                    </button>
+                    <a
+                      href="#contact"
+                      data-select-service="Portfolio Websites"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF]"
+                    >
+                      <span>Request similar</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>
@@ -1274,146 +1372,251 @@
               data-project-index="1"
               data-project-name="MAZENTIH Theme"
               data-project-category="Full-Stack Development"
-              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+              data-project-industry="Apparel &amp; E-Commerce"
+              data-project-description="Custom Shopify brand storefront theme for alternative gymwear and streetwear label MAZENTIH, featuring drop highlights, announcement bars, and multi-currency browsing."
+              data-project-image="/assets/projects/mazentih-shop.jpg"
+              data-project-domain="mazentih.shop"
+              data-project-url="https://mazentih.shop/"
+              data-project-access="Private / Internal Web App"
+              data-project-tech="Shopify • Liquid • CSS3 • JavaScript • Responsive UI"
+              class="group w-full"
             >
-              <!-- Browser / Laptop Screenshot Frame -->
-              <div class="lg:col-span-6 xl:col-span-7">
-                <div
-                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
-                  data-anim="project-frame"
-                >
-                  <!-- Browser Top Bar -->
-                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
-                    <div class="flex items-center gap-1.5 shrink-0">
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                    </div>
-                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
-                      mazentih.shop
-                    </span>
-                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
-                      02
-                    </span>
+              <!-- Big 16:9 Browser Frame -->
+              <div
+                class="project-clip-frame w-full mx-auto lg:max-w-[min(100%,calc((100vh-255px)*16/9))] rounded-2xl sm:rounded-3xl border border-[#EAEAEA] bg-[#0E1117] overflow-hidden shadow-[0_20px_55px_rgba(16,16,16,0.10)] group-hover:border-[#1647FF]/50 transition-colors duration-300 will-change-transform"
+                data-anim="project-frame"
+              >
+                <!-- Slim Browser Bar -->
+                <div class="h-8 sm:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-5 flex items-center justify-between gap-3 relative z-20">
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
                   </div>
-
-                  <!-- Project Screenshot -->
-                  
-                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
-                      <img
-                        src="./assets/projects/mazentih-shop.jpg"
-                        alt="MAZENTIH Theme website preview"
-                        loading="lazy"
-                        decoding="async"
-                        class="w-full h-full object-cover object-top will-change-transform"
-                        data-anim="project-media"
-                      />
-                    </div>
-                  
-                </div>
-              </div>
-
-              <!-- Project Metadata -->
-              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
-                <div>
-                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                      Full-Stack Development
-                    </span>
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
-                      Apparel &amp; E-Commerce
-                    </span>
-                  </div>
-
-                  <h3
-                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
-                    data-anim="project-title"
+                  <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                    mazentih.shop
+                  </span>
+                  <button
+                    type="button"
+                    data-project-fullscreen="1"
+                    aria-label="Open MAZENTIH Theme in 16:9 full screen"
+                    class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1647FF] hover:text-[#0E37D6] shrink-0 cursor-pointer py-1 px-2 rounded-md hover:bg-[#EAF1FF] transition-colors"
                   >
-                    MAZENTIH Theme
-                  </h3>
-
-                  
-                    <p
-                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
-                      data-anim="project-desc"
-                    >
-                      Custom Shopify brand storefront theme for alternative gymwear and streetwear label MAZENTIH, featuring drop highlights, announcement bars, and multi-currency browsing.
-                    </p>
-                  
-
-                  <!-- Technologies -->
-                  <div class="mt-4" data-anim="project-tech-block">
-                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
-                      Technologies
-                    </span>
-                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Shopify
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Liquid
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          CSS3
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          JavaScript
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Responsive UI
-                        </span>
-                      
-                    </div>
-                  </div>
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                    </svg>
+                    <span class="hidden sm:inline">16:9 Full</span>
+                  </button>
                 </div>
 
-                <!-- Live Link or Internal App Action -->
-                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                <!-- Big 16:9 Image + Hover Details Overlay -->
+                <div class="relative aspect-video w-full overflow-hidden bg-[#0E1117]">
                   
-                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
-                      <a
-                        href="https://mazentih.shop/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                    <img
+                      src="./assets/projects/mazentih-shop.jpg"
+                      alt="MAZENTIH Theme website preview"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-full h-full object-cover object-top will-change-transform transition-transform duration-500 ease-out lg:group-hover:scale-[1.03]"
+                      data-anim="project-media"
+                    />
+                  
+
+                  <!-- Clickable Image Trigger for 16:9 Full Screen (underneath hover actions) -->
+                  <button
+                    type="button"
+                    data-project-fullscreen="1"
+                    aria-label="Expand MAZENTIH Theme in 16:9 full-screen mode"
+                    class="absolute inset-0 z-10 w-full h-full cursor-zoom-in focus:outline-none"
+                  ></button>
+
+                  <!-- Resting Minimal Caption Bar (Desktop fades out on hover) -->
+                  <div
+                    class="pointer-events-none absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 sm:p-6 lg:p-8 flex items-end justify-between gap-4 transition-opacity duration-300 lg:group-hover:opacity-0 lg:group-focus-within:opacity-0"
+                  >
+                    <div class="min-w-0">
+                      <span class="inline-block px-2.5 py-1 rounded-md bg-[#1647FF] text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
+                        02 · Full-Stack Development
+                      </span>
+                      <h3 class="font-display text-lg sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white truncate">
+                        MAZENTIH Theme
+                      </h3>
+                    </div>
+                    <span class="hidden lg:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/15 backdrop-blur-sm border border-white/25 text-xs font-semibold text-white shrink-0">
+                      Hover for details · Click for 16:9
+                    </span>
+                  </div>
+
+                  <!-- Desktop Hover Detailed Overlay -->
+                  <div
+                    class="hidden lg:flex flex-col justify-between absolute inset-0 z-20 bg-[#0B0E17]/88 backdrop-blur-md p-7 xl:p-10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:pointer-events-auto transition-all duration-300"
+                    data-anim="project-hover-details"
+                  >
+                    <div class="flex items-start justify-between gap-6">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-[#1647FF] text-white text-xs font-bold uppercase tracking-wider">
+                          02 · Full-Stack Development
+                        </span>
+                        <span class="px-3 py-1 rounded-lg bg-white/10 border border-white/15 text-white/90 text-xs font-semibold">
+                          Apparel &amp; E-Commerce
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        data-project-fullscreen="1"
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold transition-colors cursor-pointer shrink-0"
                       >
-                        <span>Visit Live Project</span>
-                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M7 17 17 7M7 7h10v10"/>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
                         </svg>
-                      </a>
+                        <span>16:9 Full Screen</span>
+                      </button>
+                    </div>
+
+                    <div class="max-w-2xl my-auto">
+                      <h3 class="font-display text-3xl xl:text-4xl font-extrabold tracking-tight text-white">
+                        MAZENTIH Theme
+                      </h3>
+                      
+                        <p class="mt-3 text-base xl:text-lg leading-relaxed text-white/80">
+                          Custom Shopify brand storefront theme for alternative gymwear and streetwear label MAZENTIH, featuring drop highlights, announcement bars, and multi-currency browsing.
+                        </p>
+                      
+                      <div class="mt-5 flex flex-wrap gap-2">
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Shopify
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Liquid
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            CSS3
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            JavaScript
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Responsive UI
+                          </span>
+                        
+                      </div>
+                    </div>
+
+                    <div class="pt-5 border-t border-white/15 flex items-center justify-between gap-4">
+                      
+                        <a
+                          href="https://mazentih.shop/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                        >
+                          <span>Visit Live Project</span>
+                          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 17 17 7M7 7h10v10"/>
+                          </svg>
+                        </a>
+                      
+
                       <a
                         href="#contact"
                         data-select-service="Full-Stack Development"
-                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                        class="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#84A3FF] transition-colors"
                       >
-                        <span>Request similar</span>
-                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <span>Request similar build</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                           <path d="M7 17 17 7M7 7h10v10"/>
                         </svg>
                       </a>
                     </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mobile / Tablet Details Panel (always accessible on touchscreens) -->
+              <div class="lg:hidden mt-4 bg-white border border-[#EAEAEA] rounded-2xl p-5 sm:p-6" data-anim="project-meta">
+                <div class="flex flex-wrap items-center gap-2 mb-3" data-anim="project-badges">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-xs font-bold uppercase tracking-wider">
+                    Full-Stack Development
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-xs font-semibold">
+                    Apparel &amp; E-Commerce
+                  </span>
+                </div>
+
+                <h3 class="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#101010]" data-anim="project-title">
+                  MAZENTIH Theme
+                </h3>
+
+                
+                  <p class="mt-2 text-sm sm:text-base leading-relaxed text-[#777777]" data-anim="project-desc">
+                    Custom Shopify brand storefront theme for alternative gymwear and streetwear label MAZENTIH, featuring drop highlights, announcement bars, and multi-currency browsing.
+                  </p>
+                
+
+                <div class="mt-4 flex flex-wrap gap-1.5" data-anim="project-tech-block">
                   
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Shopify
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Liquid
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      CSS3
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      JavaScript
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Responsive UI
+                    </span>
+                  
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5" data-anim="project-cta">
+                  
+                    <a
+                      href="https://mazentih.shop/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                    >
+                      <span>Visit Live Project</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3">
+                    <button
+                      type="button"
+                      data-project-fullscreen="1"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-[#EAF1FF] text-[#1647FF] text-sm font-semibold cursor-pointer"
+                    >
+                      <span>16:9 Full</span>
+                    </button>
+                    <a
+                      href="#contact"
+                      data-select-service="Full-Stack Development"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF]"
+                    >
+                      <span>Request similar</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>
@@ -1424,146 +1627,251 @@
               data-project-index="2"
               data-project-name="MAZENTIH New"
               data-project-category="Website Redesign"
-              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+              data-project-industry="Streetwear &amp; E-Commerce"
+              data-project-description="Dark-editorial Shopify storefront redesign for MAZENTIH, elevating brand presence with high-contrast drop storytelling, custom typography, and streamlined collection navigation."
+              data-project-image="/assets/projects/mazentih-shop-new.jpg"
+              data-project-domain="mazentih.shop"
+              data-project-url="https://mazentih.shop/"
+              data-project-access="Private / Internal Web App"
+              data-project-tech="Shopify • Liquid • CSS3 • JavaScript • Storefront UX"
+              class="group w-full"
             >
-              <!-- Browser / Laptop Screenshot Frame -->
-              <div class="lg:col-span-6 xl:col-span-7">
-                <div
-                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
-                  data-anim="project-frame"
-                >
-                  <!-- Browser Top Bar -->
-                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
-                    <div class="flex items-center gap-1.5 shrink-0">
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                    </div>
-                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
-                      mazentih.shop
-                    </span>
-                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
-                      03
-                    </span>
+              <!-- Big 16:9 Browser Frame -->
+              <div
+                class="project-clip-frame w-full mx-auto lg:max-w-[min(100%,calc((100vh-255px)*16/9))] rounded-2xl sm:rounded-3xl border border-[#EAEAEA] bg-[#0E1117] overflow-hidden shadow-[0_20px_55px_rgba(16,16,16,0.10)] group-hover:border-[#1647FF]/50 transition-colors duration-300 will-change-transform"
+                data-anim="project-frame"
+              >
+                <!-- Slim Browser Bar -->
+                <div class="h-8 sm:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-5 flex items-center justify-between gap-3 relative z-20">
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
                   </div>
-
-                  <!-- Project Screenshot -->
-                  
-                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
-                      <img
-                        src="./assets/projects/mazentih-shop-new.jpg"
-                        alt="MAZENTIH New website preview"
-                        loading="lazy"
-                        decoding="async"
-                        class="w-full h-full object-cover object-top will-change-transform"
-                        data-anim="project-media"
-                      />
-                    </div>
-                  
-                </div>
-              </div>
-
-              <!-- Project Metadata -->
-              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
-                <div>
-                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                      Website Redesign
-                    </span>
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
-                      Streetwear &amp; E-Commerce
-                    </span>
-                  </div>
-
-                  <h3
-                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
-                    data-anim="project-title"
+                  <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                    mazentih.shop
+                  </span>
+                  <button
+                    type="button"
+                    data-project-fullscreen="2"
+                    aria-label="Open MAZENTIH New in 16:9 full screen"
+                    class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1647FF] hover:text-[#0E37D6] shrink-0 cursor-pointer py-1 px-2 rounded-md hover:bg-[#EAF1FF] transition-colors"
                   >
-                    MAZENTIH New
-                  </h3>
-
-                  
-                    <p
-                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
-                      data-anim="project-desc"
-                    >
-                      Dark-editorial Shopify storefront redesign for MAZENTIH, elevating brand presence with high-contrast drop storytelling, custom typography, and streamlined collection navigation.
-                    </p>
-                  
-
-                  <!-- Technologies -->
-                  <div class="mt-4" data-anim="project-tech-block">
-                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
-                      Technologies
-                    </span>
-                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Shopify
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Liquid
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          CSS3
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          JavaScript
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Storefront UX
-                        </span>
-                      
-                    </div>
-                  </div>
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                    </svg>
+                    <span class="hidden sm:inline">16:9 Full</span>
+                  </button>
                 </div>
 
-                <!-- Live Link or Internal App Action -->
-                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                <!-- Big 16:9 Image + Hover Details Overlay -->
+                <div class="relative aspect-video w-full overflow-hidden bg-[#0E1117]">
                   
-                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
-                      <a
-                        href="https://mazentih.shop/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                    <img
+                      src="./assets/projects/mazentih-shop-new.jpg"
+                      alt="MAZENTIH New website preview"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-full h-full object-cover object-top will-change-transform transition-transform duration-500 ease-out lg:group-hover:scale-[1.03]"
+                      data-anim="project-media"
+                    />
+                  
+
+                  <!-- Clickable Image Trigger for 16:9 Full Screen (underneath hover actions) -->
+                  <button
+                    type="button"
+                    data-project-fullscreen="2"
+                    aria-label="Expand MAZENTIH New in 16:9 full-screen mode"
+                    class="absolute inset-0 z-10 w-full h-full cursor-zoom-in focus:outline-none"
+                  ></button>
+
+                  <!-- Resting Minimal Caption Bar (Desktop fades out on hover) -->
+                  <div
+                    class="pointer-events-none absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 sm:p-6 lg:p-8 flex items-end justify-between gap-4 transition-opacity duration-300 lg:group-hover:opacity-0 lg:group-focus-within:opacity-0"
+                  >
+                    <div class="min-w-0">
+                      <span class="inline-block px-2.5 py-1 rounded-md bg-[#1647FF] text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
+                        03 · Website Redesign
+                      </span>
+                      <h3 class="font-display text-lg sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white truncate">
+                        MAZENTIH New
+                      </h3>
+                    </div>
+                    <span class="hidden lg:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/15 backdrop-blur-sm border border-white/25 text-xs font-semibold text-white shrink-0">
+                      Hover for details · Click for 16:9
+                    </span>
+                  </div>
+
+                  <!-- Desktop Hover Detailed Overlay -->
+                  <div
+                    class="hidden lg:flex flex-col justify-between absolute inset-0 z-20 bg-[#0B0E17]/88 backdrop-blur-md p-7 xl:p-10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:pointer-events-auto transition-all duration-300"
+                    data-anim="project-hover-details"
+                  >
+                    <div class="flex items-start justify-between gap-6">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-[#1647FF] text-white text-xs font-bold uppercase tracking-wider">
+                          03 · Website Redesign
+                        </span>
+                        <span class="px-3 py-1 rounded-lg bg-white/10 border border-white/15 text-white/90 text-xs font-semibold">
+                          Streetwear &amp; E-Commerce
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        data-project-fullscreen="2"
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold transition-colors cursor-pointer shrink-0"
                       >
-                        <span>Visit Live Project</span>
-                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M7 17 17 7M7 7h10v10"/>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
                         </svg>
-                      </a>
+                        <span>16:9 Full Screen</span>
+                      </button>
+                    </div>
+
+                    <div class="max-w-2xl my-auto">
+                      <h3 class="font-display text-3xl xl:text-4xl font-extrabold tracking-tight text-white">
+                        MAZENTIH New
+                      </h3>
+                      
+                        <p class="mt-3 text-base xl:text-lg leading-relaxed text-white/80">
+                          Dark-editorial Shopify storefront redesign for MAZENTIH, elevating brand presence with high-contrast drop storytelling, custom typography, and streamlined collection navigation.
+                        </p>
+                      
+                      <div class="mt-5 flex flex-wrap gap-2">
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Shopify
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Liquid
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            CSS3
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            JavaScript
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Storefront UX
+                          </span>
+                        
+                      </div>
+                    </div>
+
+                    <div class="pt-5 border-t border-white/15 flex items-center justify-between gap-4">
+                      
+                        <a
+                          href="https://mazentih.shop/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                        >
+                          <span>Visit Live Project</span>
+                          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 17 17 7M7 7h10v10"/>
+                          </svg>
+                        </a>
+                      
+
                       <a
                         href="#contact"
                         data-select-service="Website Redesign"
-                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                        class="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#84A3FF] transition-colors"
                       >
-                        <span>Request similar</span>
-                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <span>Request similar build</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                           <path d="M7 17 17 7M7 7h10v10"/>
                         </svg>
                       </a>
                     </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mobile / Tablet Details Panel (always accessible on touchscreens) -->
+              <div class="lg:hidden mt-4 bg-white border border-[#EAEAEA] rounded-2xl p-5 sm:p-6" data-anim="project-meta">
+                <div class="flex flex-wrap items-center gap-2 mb-3" data-anim="project-badges">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-xs font-bold uppercase tracking-wider">
+                    Website Redesign
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-xs font-semibold">
+                    Streetwear &amp; E-Commerce
+                  </span>
+                </div>
+
+                <h3 class="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#101010]" data-anim="project-title">
+                  MAZENTIH New
+                </h3>
+
+                
+                  <p class="mt-2 text-sm sm:text-base leading-relaxed text-[#777777]" data-anim="project-desc">
+                    Dark-editorial Shopify storefront redesign for MAZENTIH, elevating brand presence with high-contrast drop storytelling, custom typography, and streamlined collection navigation.
+                  </p>
+                
+
+                <div class="mt-4 flex flex-wrap gap-1.5" data-anim="project-tech-block">
                   
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Shopify
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Liquid
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      CSS3
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      JavaScript
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Storefront UX
+                    </span>
+                  
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5" data-anim="project-cta">
+                  
+                    <a
+                      href="https://mazentih.shop/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                    >
+                      <span>Visit Live Project</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3">
+                    <button
+                      type="button"
+                      data-project-fullscreen="2"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-[#EAF1FF] text-[#1647FF] text-sm font-semibold cursor-pointer"
+                    >
+                      <span>16:9 Full</span>
+                    </button>
+                    <a
+                      href="#contact"
+                      data-select-service="Website Redesign"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF]"
+                    >
+                      <span>Request similar</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>
@@ -1574,142 +1882,239 @@
               data-project-index="3"
               data-project-name="Stock Management"
               data-project-category="Full-Stack Development"
-              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+              data-project-industry="Inventory &amp; Operations"
+              data-project-description="Arabic RTL internal inventory management dashboard built for gym operations, covering products, stock tracking, debts, reports, activity logs, and role-based user permissions."
+              data-project-image="/assets/projects/stock-management.png"
+              data-project-domain="Private Web Application"
+              data-project-url=""
+              data-project-access="Private / Internal Web App"
+              data-project-tech="HTML5 • CSS3 • JavaScript • Node.js • RTL Dashboard UI"
+              class="group w-full"
             >
-              <!-- Browser / Laptop Screenshot Frame -->
-              <div class="lg:col-span-6 xl:col-span-7">
-                <div
-                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
-                  data-anim="project-frame"
-                >
-                  <!-- Browser Top Bar -->
-                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
-                    <div class="flex items-center gap-1.5 shrink-0">
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                    </div>
-                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
-                      Private Web Application
-                    </span>
-                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
-                      04
-                    </span>
+              <!-- Big 16:9 Browser Frame -->
+              <div
+                class="project-clip-frame w-full mx-auto lg:max-w-[min(100%,calc((100vh-255px)*16/9))] rounded-2xl sm:rounded-3xl border border-[#EAEAEA] bg-[#0E1117] overflow-hidden shadow-[0_20px_55px_rgba(16,16,16,0.10)] group-hover:border-[#1647FF]/50 transition-colors duration-300 will-change-transform"
+                data-anim="project-frame"
+              >
+                <!-- Slim Browser Bar -->
+                <div class="h-8 sm:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-5 flex items-center justify-between gap-3 relative z-20">
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
                   </div>
-
-                  <!-- Project Screenshot -->
-                  
-                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
-                      <img
-                        src="./assets/projects/stock-management.png"
-                        alt="Stock Management website preview"
-                        loading="lazy"
-                        decoding="async"
-                        class="w-full h-full object-cover object-top will-change-transform"
-                        data-anim="project-media"
-                      />
-                    </div>
-                  
-                </div>
-              </div>
-
-              <!-- Project Metadata -->
-              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
-                <div>
-                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                      Full-Stack Development
-                    </span>
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
-                      Inventory &amp; Operations
-                    </span>
-                  </div>
-
-                  <h3
-                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
-                    data-anim="project-title"
+                  <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                    Private Web Application
+                  </span>
+                  <button
+                    type="button"
+                    data-project-fullscreen="3"
+                    aria-label="Open Stock Management in 16:9 full screen"
+                    class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1647FF] hover:text-[#0E37D6] shrink-0 cursor-pointer py-1 px-2 rounded-md hover:bg-[#EAF1FF] transition-colors"
                   >
-                    Stock Management
-                  </h3>
-
-                  
-                    <p
-                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
-                      data-anim="project-desc"
-                    >
-                      Arabic RTL internal inventory management dashboard built for gym operations, covering products, stock tracking, debts, reports, activity logs, and role-based user permissions.
-                    </p>
-                  
-
-                  <!-- Technologies -->
-                  <div class="mt-4" data-anim="project-tech-block">
-                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
-                      Technologies
-                    </span>
-                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          HTML5
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          CSS3
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          JavaScript
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Node.js
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          RTL Dashboard UI
-                        </span>
-                      
-                    </div>
-                  </div>
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                    </svg>
+                    <span class="hidden sm:inline">16:9 Full</span>
+                  </button>
                 </div>
 
-                <!-- Live Link or Internal App Action -->
-                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                <!-- Big 16:9 Image + Hover Details Overlay -->
+                <div class="relative aspect-video w-full overflow-hidden bg-[#0E1117]">
                   
-                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2 sm:gap-3">
-                      <span class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#777777] py-1">
-                        <svg class="w-4 h-4 text-[#1647FF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
-                          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-                        </svg>
-                        <span>Private / Internal Web App</span>
+                    <img
+                      src="./assets/projects/stock-management.png"
+                      alt="Stock Management website preview"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-full h-full object-cover object-top will-change-transform transition-transform duration-500 ease-out lg:group-hover:scale-[1.03]"
+                      data-anim="project-media"
+                    />
+                  
+
+                  <!-- Clickable Image Trigger for 16:9 Full Screen (underneath hover actions) -->
+                  <button
+                    type="button"
+                    data-project-fullscreen="3"
+                    aria-label="Expand Stock Management in 16:9 full-screen mode"
+                    class="absolute inset-0 z-10 w-full h-full cursor-zoom-in focus:outline-none"
+                  ></button>
+
+                  <!-- Resting Minimal Caption Bar (Desktop fades out on hover) -->
+                  <div
+                    class="pointer-events-none absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 sm:p-6 lg:p-8 flex items-end justify-between gap-4 transition-opacity duration-300 lg:group-hover:opacity-0 lg:group-focus-within:opacity-0"
+                  >
+                    <div class="min-w-0">
+                      <span class="inline-block px-2.5 py-1 rounded-md bg-[#1647FF] text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
+                        04 · Full-Stack Development
                       </span>
+                      <h3 class="font-display text-lg sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white truncate">
+                        Stock Management
+                      </h3>
+                    </div>
+                    <span class="hidden lg:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/15 backdrop-blur-sm border border-white/25 text-xs font-semibold text-white shrink-0">
+                      Hover for details · Click for 16:9
+                    </span>
+                  </div>
+
+                  <!-- Desktop Hover Detailed Overlay -->
+                  <div
+                    class="hidden lg:flex flex-col justify-between absolute inset-0 z-20 bg-[#0B0E17]/88 backdrop-blur-md p-7 xl:p-10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:pointer-events-auto transition-all duration-300"
+                    data-anim="project-hover-details"
+                  >
+                    <div class="flex items-start justify-between gap-6">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-[#1647FF] text-white text-xs font-bold uppercase tracking-wider">
+                          04 · Full-Stack Development
+                        </span>
+                        <span class="px-3 py-1 rounded-lg bg-white/10 border border-white/15 text-white/90 text-xs font-semibold">
+                          Inventory &amp; Operations
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        data-project-fullscreen="3"
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold transition-colors cursor-pointer shrink-0"
+                      >
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                        </svg>
+                        <span>16:9 Full Screen</span>
+                      </button>
+                    </div>
+
+                    <div class="max-w-2xl my-auto">
+                      <h3 class="font-display text-3xl xl:text-4xl font-extrabold tracking-tight text-white">
+                        Stock Management
+                      </h3>
+                      
+                        <p class="mt-3 text-base xl:text-lg leading-relaxed text-white/80">
+                          Arabic RTL internal inventory management dashboard built for gym operations, covering products, stock tracking, debts, reports, activity logs, and role-based user permissions.
+                        </p>
+                      
+                      <div class="mt-5 flex flex-wrap gap-2">
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            HTML5
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            CSS3
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            JavaScript
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Node.js
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            RTL Dashboard UI
+                          </span>
+                        
+                      </div>
+                    </div>
+
+                    <div class="pt-5 border-t border-white/15 flex items-center justify-between gap-4">
+                      
+                        <span class="inline-flex items-center gap-2 text-sm font-semibold text-white/80">
+                          <svg class="w-4 h-4 text-[#7EA0FF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                          </svg>
+                          <span>Private / Internal Web App</span>
+                        </span>
+                      
+
                       <a
                         href="#contact"
                         data-select-service="Full-Stack Development"
-                        class="inline-flex items-center gap-2 min-h-[44px] py-2 text-sm font-semibold text-[#1647FF] hover:underline whitespace-nowrap"
+                        class="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#84A3FF] transition-colors"
                       >
-                        <span>Request a similar build</span>
-                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <span>Request similar build</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                           <path d="M7 17 17 7M7 7h10v10"/>
                         </svg>
                       </a>
                     </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mobile / Tablet Details Panel (always accessible on touchscreens) -->
+              <div class="lg:hidden mt-4 bg-white border border-[#EAEAEA] rounded-2xl p-5 sm:p-6" data-anim="project-meta">
+                <div class="flex flex-wrap items-center gap-2 mb-3" data-anim="project-badges">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-xs font-bold uppercase tracking-wider">
+                    Full-Stack Development
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-xs font-semibold">
+                    Inventory &amp; Operations
+                  </span>
+                </div>
+
+                <h3 class="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#101010]" data-anim="project-title">
+                  Stock Management
+                </h3>
+
+                
+                  <p class="mt-2 text-sm sm:text-base leading-relaxed text-[#777777]" data-anim="project-desc">
+                    Arabic RTL internal inventory management dashboard built for gym operations, covering products, stock tracking, debts, reports, activity logs, and role-based user permissions.
+                  </p>
+                
+
+                <div class="mt-4 flex flex-wrap gap-1.5" data-anim="project-tech-block">
                   
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      HTML5
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      CSS3
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      JavaScript
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Node.js
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      RTL Dashboard UI
+                    </span>
+                  
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5" data-anim="project-cta">
+                  
+                    <span class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#777777] py-1">
+                      Private / Internal Web App
+                    </span>
+                  
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3">
+                    <button
+                      type="button"
+                      data-project-fullscreen="3"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-[#EAF1FF] text-[#1647FF] text-sm font-semibold cursor-pointer"
+                    >
+                      <span>16:9 Full</span>
+                    </button>
+                    <a
+                      href="#contact"
+                      data-select-service="Full-Stack Development"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF]"
+                    >
+                      <span>Request similar</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>
@@ -1720,139 +2125,243 @@
               data-project-index="4"
               data-project-name="F1 Moving Company"
               data-project-category="Landing Pages"
-              class="bg-white border border-[#EAEAEA] rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-6 xl:p-8 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-6 xl:gap-9 items-center hover:border-[#1647FF]/40 transition-colors duration-200"
+              data-project-industry="Moving &amp; Logistics · Dallas–Fort Worth"
+              data-project-description="Conversion-focused service website for Dallas–Fort Worth moving company F1 Moving, pairing clear residential and commercial offerings with an immediate quote request form."
+              data-project-image="/assets/projects/f1-moving.jpg"
+              data-project-domain="f1-moving.com"
+              data-project-url="https://f1-moving.com/"
+              data-project-access="Private / Internal Web App"
+              data-project-tech="Framer • Responsive UI • Lead Capture UX • Local SEO"
+              class="group w-full"
             >
-              <!-- Browser / Laptop Screenshot Frame -->
-              <div class="lg:col-span-6 xl:col-span-7">
-                <div
-                  class="project-clip-frame rounded-xl sm:rounded-2xl border border-[#EAEAEA] bg-[#F7F9FC] overflow-hidden shadow-[0_12px_36px_rgba(16,16,16,0.05)] will-change-transform"
-                  data-anim="project-frame"
-                >
-                  <!-- Browser Top Bar -->
-                  <div class="h-8 xl:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-4 flex items-center justify-between gap-3 relative z-10">
-                    <div class="flex items-center gap-1.5 shrink-0">
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                      <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#EAEAEA]"></span>
-                    </div>
-                    <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
-                      f1-moving.com
-                    </span>
-                    <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1647FF] shrink-0">
-                      05
-                    </span>
+              <!-- Big 16:9 Browser Frame -->
+              <div
+                class="project-clip-frame w-full mx-auto lg:max-w-[min(100%,calc((100vh-255px)*16/9))] rounded-2xl sm:rounded-3xl border border-[#EAEAEA] bg-[#0E1117] overflow-hidden shadow-[0_20px_55px_rgba(16,16,16,0.10)] group-hover:border-[#1647FF]/50 transition-colors duration-300 will-change-transform"
+                data-anim="project-frame"
+              >
+                <!-- Slim Browser Bar -->
+                <div class="h-8 sm:h-9 bg-white border-b border-[#EAEAEA] px-3.5 sm:px-5 flex items-center justify-between gap-3 relative z-20">
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
+                    <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#E2E2E2]"></span>
                   </div>
-
-                  <!-- Project Screenshot -->
-                  
-                    <div class="aspect-[2/1] bg-[#F7F9FC] overflow-hidden">
-                      <img
-                        src="./assets/projects/f1-moving.jpg"
-                        alt="F1 Moving Company website preview"
-                        loading="lazy"
-                        decoding="async"
-                        class="w-full h-full object-cover object-top will-change-transform"
-                        data-anim="project-media"
-                      />
-                    </div>
-                  
-                </div>
-              </div>
-
-              <!-- Project Metadata -->
-              <div class="lg:col-span-6 xl:col-span-5 flex flex-col justify-between" data-anim="project-meta">
-                <div>
-                  <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3" data-anim="project-badges">
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                      Landing Pages
-                    </span>
-                    <span class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-[11px] sm:text-xs font-semibold">
-                      Moving &amp; Logistics · Dallas–Fort Worth
-                    </span>
-                  </div>
-
-                  <h3
-                    class="font-display text-xl sm:text-2xl xl:text-[1.75rem] font-extrabold tracking-tight leading-tight text-[#101010]"
-                    data-anim="project-title"
+                  <span class="text-[11px] sm:text-xs font-medium text-[#777777] truncate min-w-0">
+                    f1-moving.com
+                  </span>
+                  <button
+                    type="button"
+                    data-project-fullscreen="4"
+                    aria-label="Open F1 Moving Company in 16:9 full screen"
+                    class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1647FF] hover:text-[#0E37D6] shrink-0 cursor-pointer py-1 px-2 rounded-md hover:bg-[#EAF1FF] transition-colors"
                   >
-                    F1 Moving Company
-                  </h3>
-
-                  
-                    <p
-                      class="mt-2.5 text-sm leading-relaxed text-[#777777] lg:line-clamp-3 xl:line-clamp-none"
-                      data-anim="project-desc"
-                    >
-                      Conversion-focused service website for Dallas–Fort Worth moving company F1 Moving, pairing clear residential and commercial offerings with an immediate quote request form.
-                    </p>
-                  
-
-                  <!-- Technologies -->
-                  <div class="mt-4" data-anim="project-tech-block">
-                    <span class="block text-[11px] font-bold uppercase tracking-wider text-[#777777] mb-2">
-                      Technologies
-                    </span>
-                    <div class="flex flex-wrap gap-1.5 sm:gap-2">
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Framer
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Responsive UI
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Lead Capture UX
-                        </span>
-                      
-                        <span
-                          class="px-2.5 sm:px-3 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]"
-                          data-anim="project-tech-item"
-                        >
-                          Local SEO
-                        </span>
-                      
-                    </div>
-                  </div>
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                    </svg>
+                    <span class="hidden sm:inline">16:9 Full</span>
+                  </button>
                 </div>
 
-                <!-- Live Link or Internal App Action -->
-                <div class="mt-5 pt-4 border-t border-[#EAEAEA]" data-anim="project-cta">
+                <!-- Big 16:9 Image + Hover Details Overlay -->
+                <div class="relative aspect-video w-full overflow-hidden bg-[#0E1117]">
                   
-                    <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 sm:gap-3">
-                      <a
-                        href="https://f1-moving.com/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 xl:px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                    <img
+                      src="./assets/projects/f1-moving.jpg"
+                      alt="F1 Moving Company website preview"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-full h-full object-cover object-top will-change-transform transition-transform duration-500 ease-out lg:group-hover:scale-[1.03]"
+                      data-anim="project-media"
+                    />
+                  
+
+                  <!-- Clickable Image Trigger for 16:9 Full Screen (underneath hover actions) -->
+                  <button
+                    type="button"
+                    data-project-fullscreen="4"
+                    aria-label="Expand F1 Moving Company in 16:9 full-screen mode"
+                    class="absolute inset-0 z-10 w-full h-full cursor-zoom-in focus:outline-none"
+                  ></button>
+
+                  <!-- Resting Minimal Caption Bar (Desktop fades out on hover) -->
+                  <div
+                    class="pointer-events-none absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-4 sm:p-6 lg:p-8 flex items-end justify-between gap-4 transition-opacity duration-300 lg:group-hover:opacity-0 lg:group-focus-within:opacity-0"
+                  >
+                    <div class="min-w-0">
+                      <span class="inline-block px-2.5 py-1 rounded-md bg-[#1647FF] text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
+                        05 · Landing Pages
+                      </span>
+                      <h3 class="font-display text-lg sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white truncate">
+                        F1 Moving Company
+                      </h3>
+                    </div>
+                    <span class="hidden lg:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/15 backdrop-blur-sm border border-white/25 text-xs font-semibold text-white shrink-0">
+                      Hover for details · Click for 16:9
+                    </span>
+                  </div>
+
+                  <!-- Desktop Hover Detailed Overlay -->
+                  <div
+                    class="hidden lg:flex flex-col justify-between absolute inset-0 z-20 bg-[#0B0E17]/88 backdrop-blur-md p-7 xl:p-10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:pointer-events-auto transition-all duration-300"
+                    data-anim="project-hover-details"
+                  >
+                    <div class="flex items-start justify-between gap-6">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-[#1647FF] text-white text-xs font-bold uppercase tracking-wider">
+                          05 · Landing Pages
+                        </span>
+                        <span class="px-3 py-1 rounded-lg bg-white/10 border border-white/15 text-white/90 text-xs font-semibold">
+                          Moving &amp; Logistics · Dallas–Fort Worth
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        data-project-fullscreen="4"
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold transition-colors cursor-pointer shrink-0"
                       >
-                        <span>Visit Live Project</span>
-                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M7 17 17 7M7 7h10v10"/>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
                         </svg>
-                      </a>
+                        <span>16:9 Full Screen</span>
+                      </button>
+                    </div>
+
+                    <div class="max-w-2xl my-auto">
+                      <h3 class="font-display text-3xl xl:text-4xl font-extrabold tracking-tight text-white">
+                        F1 Moving Company
+                      </h3>
+                      
+                        <p class="mt-3 text-base xl:text-lg leading-relaxed text-white/80">
+                          Conversion-focused service website for Dallas–Fort Worth moving company F1 Moving, pairing clear residential and commercial offerings with an immediate quote request form.
+                        </p>
+                      
+                      <div class="mt-5 flex flex-wrap gap-2">
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Framer
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Responsive UI
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Lead Capture UX
+                          </span>
+                        
+                          <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-medium text-white/90">
+                            Local SEO
+                          </span>
+                        
+                      </div>
+                    </div>
+
+                    <div class="pt-5 border-t border-white/15 flex items-center justify-between gap-4">
+                      
+                        <a
+                          href="https://f1-moving.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                        >
+                          <span>Visit Live Project</span>
+                          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 17 17 7M7 7h10v10"/>
+                          </svg>
+                        </a>
+                      
+
                       <a
                         href="#contact"
                         data-select-service="Landing Pages"
-                        class="inline-flex items-center justify-center sm:justify-start gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF] transition-colors whitespace-nowrap"
+                        class="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#84A3FF] transition-colors"
                       >
-                        <span>Request similar</span>
-                        <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <span>Request similar build</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                           <path d="M7 17 17 7M7 7h10v10"/>
                         </svg>
                       </a>
                     </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mobile / Tablet Details Panel (always accessible on touchscreens) -->
+              <div class="lg:hidden mt-4 bg-white border border-[#EAEAEA] rounded-2xl p-5 sm:p-6" data-anim="project-meta">
+                <div class="flex flex-wrap items-center gap-2 mb-3" data-anim="project-badges">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#EAF1FF] text-[#1647FF] text-xs font-bold uppercase tracking-wider">
+                    Landing Pages
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-[#777777] text-xs font-semibold">
+                    Moving &amp; Logistics · Dallas–Fort Worth
+                  </span>
+                </div>
+
+                <h3 class="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#101010]" data-anim="project-title">
+                  F1 Moving Company
+                </h3>
+
+                
+                  <p class="mt-2 text-sm sm:text-base leading-relaxed text-[#777777]" data-anim="project-desc">
+                    Conversion-focused service website for Dallas–Fort Worth moving company F1 Moving, pairing clear residential and commercial offerings with an immediate quote request form.
+                  </p>
+                
+
+                <div class="mt-4 flex flex-wrap gap-1.5" data-anim="project-tech-block">
                   
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Framer
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Responsive UI
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Lead Capture UX
+                    </span>
+                  
+                    <span class="px-2.5 py-1 rounded-lg bg-[#FAFAFA] border border-[#EAEAEA] text-xs font-medium text-[#101010]">
+                      Local SEO
+                    </span>
+                  
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#EAEAEA] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5" data-anim="project-cta">
+                  
+                    <a
+                      href="https://f1-moving.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 min-h-[44px] py-2.5 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-sm font-semibold transition-colors"
+                    >
+                      <span>Visit Live Project</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3">
+                    <button
+                      type="button"
+                      data-project-fullscreen="4"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-[#EAF1FF] text-[#1647FF] text-sm font-semibold cursor-pointer"
+                    >
+                      <span>16:9 Full</span>
+                    </button>
+                    <a
+                      href="#contact"
+                      data-select-service="Landing Pages"
+                      class="inline-flex items-center gap-1.5 min-h-[44px] py-2 text-sm font-semibold text-[#101010] hover:text-[#1647FF]"
+                    >
+                      <span>Request similar</span>
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>
@@ -1862,6 +2371,109 @@
     </div>
   </div>
 </section>
+
+<!-- 16:9 Full-Screen Big Mode Modal -->
+<div
+  id="project-fullscreen-modal"
+  class="fixed inset-0 z-[90] hidden bg-[#090B10]/95 backdrop-blur-md p-3 sm:p-6 lg:p-10 flex flex-col justify-between"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="fs-project-title"
+>
+  <!-- Top Controls -->
+  <div class="max-w-[1440px] w-full mx-auto flex items-center justify-between gap-4 text-white">
+    <div class="min-w-0 flex items-center gap-3">
+      <span id="fs-project-counter" class="font-display text-sm font-extrabold text-[#7EA0FF] tabular-nums shrink-0">01 / 05</span>
+      <span class="h-4 w-px bg-white/20 shrink-0" aria-hidden="true"></span>
+      <h3 id="fs-project-title" class="font-display text-base sm:text-xl font-bold truncate"></h3>
+      <span id="fs-project-category" class="hidden sm:inline-block px-2.5 py-1 rounded-md bg-[#1647FF] text-[11px] font-bold uppercase tracking-wider shrink-0"></span>
+    </div>
+
+    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+      <a
+        id="fs-project-live"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hidden items-center gap-2 min-h-[44px] px-4 sm:px-5 py-2 rounded-xl bg-[#1647FF] hover:bg-[#0E37D6] text-white text-xs sm:text-sm font-semibold transition-colors"
+      >
+        <span>Visit Live</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7M7 7h10v10"/>
+        </svg>
+      </a>
+      <button
+        type="button"
+        id="fs-close-btn"
+        aria-label="Close 16:9 full screen"
+        class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white transition-colors cursor-pointer"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Centered 16:9 Big Image Stage -->
+  <div class="relative flex-1 flex items-center justify-center my-3 sm:my-5 min-h-0">
+    <button
+      type="button"
+      id="fs-prev-btn"
+      aria-label="Previous project"
+      class="hidden md:inline-flex items-center justify-center w-12 h-12 rounded-full bg-white/10 hover:bg-[#1647FF] border border-white/20 text-white transition-colors cursor-pointer mr-4 shrink-0"
+    >
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m15 18-6-6 6-6"/>
+      </svg>
+    </button>
+
+    <div class="w-full max-w-[min(94vw,calc((100vh-170px)*16/9))] aspect-video rounded-xl sm:rounded-2xl overflow-hidden border border-white/15 bg-[#121620] shadow-[0_30px_90px_rgba(0,0,0,0.6)]">
+      <img
+        id="fs-project-image"
+        src=""
+        alt=""
+        class="w-full h-full object-cover object-top"
+      />
+    </div>
+
+    <button
+      type="button"
+      id="fs-next-btn"
+      aria-label="Next project"
+      class="hidden md:inline-flex items-center justify-center w-12 h-12 rounded-full bg-white/10 hover:bg-[#1647FF] border border-white/20 text-white transition-colors cursor-pointer ml-4 shrink-0"
+    >
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m9 18 6-6-6-6"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Bottom Details & Mobile Prev/Next -->
+  <div class="max-w-[1440px] w-full mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-white/80">
+    <div class="min-w-0">
+      <p id="fs-project-desc" class="text-xs sm:text-sm text-white/80 line-clamp-2 max-w-3xl"></p>
+      <p id="fs-project-tech" class="mt-1 text-[11px] font-medium text-[#84A3FF] truncate"></p>
+    </div>
+
+    <div class="flex md:hidden items-center justify-end gap-2 shrink-0">
+      <button
+        type="button"
+        id="fs-prev-mobile"
+        class="min-h-[44px] px-4 py-2 rounded-xl bg-white/10 border border-white/15 text-xs font-semibold text-white cursor-pointer"
+      >
+        ← Prev
+      </button>
+      <button
+        type="button"
+        id="fs-next-mobile"
+        class="min-h-[44px] px-4 py-2 rounded-xl bg-white/10 border border-white/15 text-xs font-semibold text-white cursor-pointer"
+      >
+        Next →
+      </button>
+    </div>
+  </div>
+</div>
 
       <section id="why" class="py-16 sm:py-24 lg:py-32 bg-[#FAFAFA] border-b border-[#EAEAEA] overflow-x-clip">
   <div class="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">

@@ -115,6 +115,7 @@ export function initSmoothScroll() {
     touchMultiplier: 1,
     autoRaf: false,
   })
+  window.djamelLenis = lenis
 
   const onScroll = () => {
     ScrollTrigger.update()

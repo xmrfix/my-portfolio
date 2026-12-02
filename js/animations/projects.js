@@ -124,12 +124,8 @@ export function initProjects({ gsap, ScrollTrigger, SplitText, EASE, splitText, 
 
   const getCardMetaTargets = (card) =>
     [
-      card.querySelector('[data-anim="project-badges"]'),
-      card.querySelector('[data-anim="project-title"]'),
-      card.querySelector('[data-anim="project-desc"]'),
-      card.querySelector('[data-anim="project-tech-block"]'),
-      card.querySelector('[data-anim="project-cta"]'),
-    ].filter(Boolean)
+      card.querySelector('[data-anim="project-meta"]'),
+    ].filter((el) => el && el.offsetParent !== null)
 
   // Measure horizontal stage fit before committing to desktop pin
   const siteHeader = document.getElementById('site-header')
@@ -152,8 +148,8 @@ export function initProjects({ gsap, ScrollTrigger, SplitText, EASE, splitText, 
       alignItems: 'stretch',
     })
     gsap.set(cards, {
-      flex: '0 0 92%',
-      width: '92%',
+      flex: '0 0 100%',
+      width: '100%',
     })
 
     const headerHeight = getHeaderHeight()
